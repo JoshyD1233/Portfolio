@@ -149,7 +149,7 @@
             font-size: 40px;
             padding-left: 155px;
             padding-right: 200px;
-            align-items: left;
+            align-items: center;
         }
 
         .content-text h6 {
@@ -258,6 +258,84 @@
             font-weight: bold; 
             
         }
+        /* Stickers */
+        .sticker-layer {
+          position: absolute;
+          inset: 0;
+          pointer-events: none;
+          z-index: 10;
+          
+        }
+
+        .sticker {
+         --rot: 0deg;
+         --scale: 1.2;
+         --lift-y: 0px;
+         --flip-x: 1;
+         --flip-y: 1;
+         position: absolute;
+         top: var(--top, 10%);
+         left: var(--left, auto);
+         right: var(--right, auto);
+         width: 105px;
+         height: auto;
+         pointer-events: auto;
+         user-select: none;
+         cursor: pointer;
+         transform:
+         translate(var(--tx, 0px), calc(var(--ty, 0px) + var(--lift-y)))
+         rotate(var(--rot))
+         scale(calc(var(--scale) * var(--flip-x)), calc(var(--scale) * var(--flip-y)));
+         transform-origin: center;
+         transition:
+         transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1),
+         filter 0.25s ease;
+
+         filter:
+
+         drop-shadow(0 0 5px #000000)
+         drop-shadow(2px 5px 8px rgba(0, 0, 0, 0.35));
+         
+        }
+
+        .sticker:hover {
+         --scale: 1.5;
+         --rot: 0deg;
+         --lift-y: -3px;
+         z-index: 20;
+         filter:
+         drop-shadow(0 0 5px #ffffff)
+         drop-shadow(6px 14px 18px rgba(0, 0, 0, 0.45));
+        }
+
+        .sticker:active {
+         --scale: 1.2;
+         --lift-y: 1px;
+         transition-duration: 0.1s;
+        }
+
+        .sticker--solid {
+         border: 3.5px solid #ffffff;
+         filter: none;
+         box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.35);
+        }
+
+        .sticker--solid:hover {
+         filter: none;
+         box-shadow: 6px 14px 18px rgba(0, 0, 0, 0.45);
+        }
+
+        .sticker--solid:active {
+         filter: none;
+         box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        @media (max-width: 1180px) {
+        .sticker-layer {
+         display: none;
+        }
+        }
+        
 
     </style>
 </head>
@@ -275,8 +353,127 @@
 
     <a href="index.html" class="invisible-home-link" title="Go to Homepage"></a>
 
+    </div>   
+
     </div>
-        
+    <div class="sticker-layer" aria-hidden="true">
+  
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 380px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 760px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 1140px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 1520px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 1900px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 2280px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 2660px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 3040px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 3420px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 3800px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 4180px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 4560px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 4940px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 5320px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 5700px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 6080px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 6460px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 6840px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 7220px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 7600px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 7980px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 8360px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 8740px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 9120px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 9500px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 9880px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 10260px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 10640px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 11020px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 11400px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 11780px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 12160px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 12540px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 12920px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 13300px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 13680px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 14060px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 14440px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 14820px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 15200px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 15580px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 15960px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 16340px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 16720px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 17100px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 17480px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 17860px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 18240px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 18620px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 19000px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 19380px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 19760px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 20140px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 20520px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 20900px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 21280px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 21660px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+
+  
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 380px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 760px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 1140px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 1520px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 1900px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 2280px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 2660px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 3040px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 3420px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 3800px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 4180px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 4560px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 4940px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 5320px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 5700px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 6080px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 6460px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 6840px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 7220px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 7600px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 7980px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 8360px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 8740px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 9120px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 9500px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 9880px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 10260px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 10640px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 11020px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 11400px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 11780px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 12160px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 12540px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 12920px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 13300px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 13680px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 14060px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 14440px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 14820px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 15200px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 15580px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 15960px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 16340px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 16720px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 17100px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 17480px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 17860px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 18240px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 18620px; --right: 7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 19000px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 19380px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 19760px; --right: 7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 20140px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 20520px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 20900px; --right: 7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 21280px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - Ship.png" alt="" class="sticker" style="--top: 21660px; --right: 7.5%; --rot: 7deg; scale: 2">
     </div>
 
     <div class= "center-box"> 
@@ -292,44 +489,314 @@
         <li>Helped set up Player Animation through Unity's Animation Tree</li>
         <li>Assisted in Texturing 3D models - Primarily for craftable items</li>
         <li>Modelled, Textured and set up the lighting in both the Ship and the Points Of Interest</li>
-        <h3>Ship Internal Design</h3>
 
-     <div class= "content-bigimage"> 
+        <p>To download and try out Polaris-13 for yourself please click <a href="https://george-chapple.itch.io/polaris-13" target="HERE">HERE</a></p>
+
+        <h6>Ship Internal Design</h6>
+
+        <p>This section covers my work on the ship's interior. While building it, I aimed for a futuristic look that fit the advanced tech of the company 'Polaris', working closely with the artists 
+            to shape the spatial layout and use their created 3D assets for the space players spend most of their time in. </p>
+
+        <h5>Initial Ship Concept</h5>
+
+        <div class= "content-bigimage"> 
        <img 
-       style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;"
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Ship Concept.png" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
+ 
+       <div class= "content-imagerow"> 
+        <img 
+        style="width: 34%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Polaris - 13/Polaris 13 - Ship Concept Model 1.png" 
+        alt="Ernest and Agatha's TopDown" width="300" height="200" >
+        <img 
+        style="width: 34%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;"  
+        src="Polaris - 13/Polaris 13 - Ship Concept Model 2.png" 
+        alt="Frostborne Boat" width="300" height="200" >
+        </div>
+
+        <p>My first task within the project was collaborating with the other two designers to create the ship and it's layout. The pictures above show my initial 2D sketch as well as its 3D model.
+             We prioritised this task as the ship is the players hub space where they spawn, craft and navigate through the map. We each designed a ship external and internal layout and quickly
+              modelled them in 3Ds Max. We did this so that we could bring the models into unity to visualise each of their feasibility.From my design we ended up using the large engine room 
+              at the back of the ship.  </p>
+
+        <h5>Cockpit</h5>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Cockpit.png" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
+
+       <p>Once the design team agreed on the final interior layout, I began building it. I started with the cockpit because it carries the most weight as the hub where players steer the ship toward 
+        new points of interest and encounters. These points of interest and encounters all all displayed on the round map table in the centre of the cockpit which shows a hologram of the ship and highlights
+        enemies and encounters in the immediate vicinity.</p> 
+
+       <h5>Exit Ramp and Central Hub</h5>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Exit Ramp.png" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
+
+       <p>Working back from the cockpit, I moved on to the ship's central hub. It is the first room players hit after spawning, whether for the first time or the tenth, since they wake up in the bedrooms 
+        at the back. Because it is also the only entrance and exit, it naturally becomes where they spend most of their time, so I kept it uncluttered for fast movement after an unexpected death. 
+        I put guard rails along the central floor edge to break up negative space, and started a pipe network running through the central rooms to give the ship more functional detail.  </p>
+
+       <h5>The Bedrooms</h5>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
        src="Polaris - 13/Polaris 13 - Bedroom.png" 
-       alt="Polaris-13 Bedroom" width="630" height="300"> 
-       <img 
-       style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-       src="Polaris - 13/Polaris 13 - Crafting Room.png" 
-       alt="Polaris-13 Crafting Room" width="630" height="300">
-       <img 
-       style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-       src="Polaris - 13/Polaris 13 - Storage Area.png" 
-       alt="Polaris-13 Storage Area" width="630" height="300">
-    
-       <p>This is a handful of images that showcase a few of the rooms within the ship that I designed. When designing these rooms creating a futuristic but easily recognisable environment was key
-        in order to effectively immerse the player within the space. The environment was also designed with the game's low-poly style in mind.</p>
-     </div>
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
 
-     <h4>Tutorial Level</h4>
+       <p>There are four bedrooms on the ship, each accessed from the exit ramp room, and they also act as the spawn points for the four players. Tying spawns to individual rooms gives each player an 
+        immediate sense of ownership and helps them orient themselves straight away after respawning. I used posters, plants and furniture to make the rooms feel lived in, which aids in the room's 
+        spatial identity. 
+       </p>
+
+       <h5>Crafting Room</h5>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Crafting Room.png" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
+
+       <p>This area of the ship is one of the most important because it houses the crafting table, the only way players can craft new items. It is packed with storage containers displaying the Polaris logo
+         to lean into the warehouse esque look I wanted. This highlights the room's functional zoning to further showcase to the player it's used as an area of production for them to create new items.
+       </p>
+
+       <h5>Utility Room </h5>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Storage Area.png" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Storage Space.png" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
+
+       <p>In the centre of the ship, I wanted to house the familiar rooms you expect from spaceships in other media. Splitting the area into four smaller sections let me fit those in while keeping a clear 
+        sightline and path down the middle so players can sprint through in high intensity moments without feeling cramped. The two main zones are the command centre and the storage space; 
+        even though the command centre never got full functionality, the storage space works as a centre point for players to keep important items. </p>
+
+       <h5>Engine Room</h5>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - EngineRoom.png" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
+
+       <p>The engine room sits at the back of the ship and spans its full width and height. Because players have to watch the fuel tanks to ensure they don't run out of fuel, they visit it constantly. 
+        Because of this, I kept the layout open to echo real engine rooms where airflow helps cool the machinery, supporting gameplay flow and spatial readability.</p>
+
+       <h5>Recreational Area</h5>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - RecreationArea.png" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
+
+       <p>There are only two rooms on the second floor of the ship, starting with a recreational room. While mostly decorative, it includes a second map table so players can check where they are
+         without trekking back to the cockpit, supporting spatial awareness and navigation clarity. I chose to include this in order to try and remove a potentially frustrating feature of only being able
+         to see the ship's location via the cockpit at the very front of the ship.
+       </p>
+
+       <h5>Plant Room</h5>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - PlantRoom.png" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
+
+       <p>The plant room was never fully implemented in the final build due to time constraints, though it was meant to supply food while players kept the back water tank topped up. I still kept the space industrial
+         with regimented grow beds down the centre to fill out negative space and add functional detail, even as a cut feature.
+       </p>
+
+     <h6>Points Of Interest</h6>
+
+     <p>The Points of Interest are key locations that can be found by players often through portals that spawn around the ship amongst the debris.
+        They offer a mix of different encounter types with some including skill-based challenges such as parkour and others being more exploration-driven.
+        These points of interest consist of:</p>
+     <li>Orbit Puzzle - A puzzle that blends both gravity and anti-gravity movement to navigate orbiting debris with loot being rewarded in the centre.</li>
+     <li>Meteor Building - A building in disarray that gives the player more information on the game's background story as well as items and loot. </li>
+     <li>Parkour Islands - A challenging anti-gravity parkour experience that requires player awareness to avoid floating meteors and rewards the players with
+        high-tier loot.</li>
+     <li>Goober Asteroid - An asteroid that can spawn alongside the ship covered in enemies and does not give the player any form of positive reward.</li>
+     <li>Space Ship Ruins - An exploration-driven encounter that has hidden chests for players to discover as well as enemies to evade.</li>
+     <p>While creating the points of interest I wanted to create a diverse set of experiences that kept each encounter unique and prevented the points of interest from
+        feeling similar to each other. </p>
+
+     <h5>Orbit Puzzle</h5>
 
      <div class= "content-bigimage"> 
        <img 
-       style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-       src="Polaris - 13/Polaris 13 - Tutorial Room 1.png" 
-       alt="Polaris-13 Tutorial Room 1" width="630" height="300"> 
-       <img 
-       style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
-       src="Polaris - 13/Polaris 13 - Hallway.png" 
-       alt="Polaris-13 Tutorial Hallway" width="630" height="300">
-       <img 
-       style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-       src="Polaris - 13/Polaris 13 - Outside.png" 
-       alt="Polaris-13 Tutorial Outside" width="630" height="300">
-     </div>
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Gravity Balls.gif" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
 
-       <p>The Tutorial Level is designed to highlight the game's most important mechanics to the player. These include:</p>
+     <p>I started experimenting with gravity spheres in Unity using the existing character controller to spot movement constraints before modelling the point of interest 
+        itself. Players can walk all the way around each sphere and break its pull by jumping off them, letting me chain multiple spheres into a climbable route with obstacles 
+        between for an increased gameplay flow and spatial layout challenge.</p>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Orbit Animation.gif" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
+
+       <p>I then began designing the point of interest in 3ds Max. I switched from a ruined building to orbiting fragments of debris circling the gravity spheres, which gave me 
+        easy obstacles that fit the space aesthetic and strengthened visual cohesion. The debris forms two layers: pillars orbiting close to the spheres, and larger building 
+        fragments outside them that make entering and leaving a real challenge. The entire point of interest was animated within 3Ds max. </p>
+
+     <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Orbit Puzzle GIF.gif" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
+
+       <p>Finally, I brought the textured model into Unity and set it up alongside the existing player controller and spawning system, placing chests with rare resources on the 
+        spheres to reward risk and skill. Completing this point of interest is the most demanding movement challenge of all the encounters, as players have to concentrate on multiple axes at 
+        once while dodging moving objects that can knock them into space, really testing spatial awareness and gameplay flow. </p>
+
+       <h5>Meteor Building</h5>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Meteor3DSMax.gif" 
+       alt="Ernest and Agatha's - Gramaphone" width="630" height="400"> 
+       </div>
+
+       <p>I started working on the meteor building in 3ds Max. My main idea was for this point of interest to be more lore focused to build on the game's underlying story, showing a building
+         struck by a meteor and abandoned by its inhabitants. I modelled it with the three floors as separate pieces so they could be decorated inside Unity later, giving each level its own 
+         spatial layout. After carving a hole in the side, I placed a meteor inside with a slight rotating animation to suggest it hadn't settled after the impact, adding subtle functional 
+         detail to the scene. </p>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Unity Meteor Building.gif" 
+       alt="Ernest and Agatha's - Gramaphone" width="630" height="400"> 
+       </div>
+
+       <p>Once I had brought the model into Unity, I experimented with player movement around the building. Thanks to the players' thruster packs, they can ascend and descend floors easily without 
+        stairs or ladders, keeping the spatial layout open and supporting smooth gameplay flow.</p>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Meteor Building Finished.gif" 
+       alt="Ernest and Agatha's - Gramaphone" width="630" height="400"> 
+       </div>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Meteor Building 2nd Floor.png" 
+       alt="Ernest and Agatha's - Gramaphone" width="630" height="400"> 
+       </div>
+
+       <p>After bringing the textures into Unity, I focused on decorating the space and building spatial awareness and immersion. I tilted objects and sprawled them across the floor to build on 
+        the environmental storytelling and show how the area was abandoned after being struck by a meteor, adding clear functional detail to the scene. </p>
+
+       <h5>Parkour Islands</h5>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Parkour Islands 3ds Max.gif" 
+       alt="Ernest and Agatha's - Gramaphone" width="630" height="400"> 
+       </div>
+
+       <p>The Parkour Islands are designed to test the players' patience and skill. I designed and modelled them in 3ds Max before bringing them into Unity to test the gaps, making sure the spatial 
+        layout felt challenging without leaving any jumps out of reach. After that, I modelled and animated floating meteors circling the islands to keep the route risky and maintain gameplay flow 
+        as players push toward the far end. </p>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Parkour Islands Unity.gif" 
+       alt="Ernest and Agatha's - Gramaphone" width="630" height="400"> 
+       </div>
+
+       <p>I then brought the textured model and animations into Unity. Once that was done, I placed a chest with rare items at the end. Like the Orbit Puzzle, 
+        I wanted to reward players for skilful play by placing rare items at the end of challenge based points of interest, tying the reward loop into gameplay flow and visual cohesion.
+       </p>
+
+       <h5>Goober Asteroid</h5>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Goober Asteroid 3ds Max.png" 
+       alt="Ernest and Agatha's - Gramaphone" width="630" height="400"> 
+       </div>
+
+       <p>The Goober asteroid was created in 3ds Max using the ship model as a scale reference. Aiming for a huge, imposing presence covered in Goobers, I wanted it to build
+         real dread and reinforce spatial awareness and visual cohesion across the encounter. </p>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Goober Asteroid.png" 
+       alt="Ernest and Agatha's - Gramaphone" width="630" height="400"> 
+       </div>
+
+       <p>After bringing the asteroid into Unity, I set about covering it with Goobers. Once it gets close to the player, it spawns enemies until the encounter is over, forcing 
+        players to deal with them before they destroy the ship and end the game. As the only encounter with a direct threat to the ship itself, it carries the heaviest encounter 
+        tension and combat pressure out of all the other points of interest. </p>
+
+       <h5>Spaceship Ruins</h5>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - RuinedShip3dsMax.png" 
+       alt="Ernest and Agatha's - Gramaphone" width="630" height="400"> 
+       </div>
+
+       <p>The spaceship ruins are the simplest of all the points of interest. To build them, I took the ship model into 3ds Max and gutted it down to the outer shell, 
+        then separated the individual segments and tilted them so the hull looked torn apart. I did this to build on the game's environmental storytelling. </p>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Space Ship Ruins.png" 
+       alt="Ernest and Agatha's - Gramaphone" width="630" height="400"> 
+       </div>
+
+       <p>I then brought the ruined ship into Unity and outfitted it with chests holding common items, along with enemies floating around the wreckage to suggest they 
+        caused its destruction. I also added storage containers marked with the Polaris logo as subtle diegetic cues, hinting that players are not the only Polaris ship
+         out in space. Overall, this point of interest leans more into environmental storytelling and lore than heavy rewards. </p>
+            
+    <h6>Tutorial Level</h6>
+
+    <p>The Tutorial Level is designed to highlight the game's most important mechanics to the player. These include:</p>
        <li>Player Movement - Both with and without gravity.</li>
        <li>Interactable Objects - Chests containing items and how to add them to their inventory.</li>
        <li>Collecting/Crafting with resources - Turning items into something new.</li>
@@ -337,47 +804,129 @@
        <p>The tutorial itself takes roughly 5 - 10 minutes to complete based on the player's skill level. Giving the player a brief showcase of the most
         critical mechanics within the game allows them to take in the environments designed in the main game without feeling overwhelmed.</p>
 
-     <h5>Points Of Interest</h5>
+     <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - TutorialLevelDungeonScrawl.png" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
 
-     <div class= "content-imagerow"> 
-       <img 
-       style="width: 22%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-       src="Polaris - 13/Polaris 13 - Orbit Puzzle.png" 
-       alt="Polaris-13 Orbit Puzzle" 
-       width="200" height="150"> 
-       <img 
-       style="width: 22%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
-       src="Polaris - 13/Polaris 13 - Space Ship Ruins.png" 
-       alt="Polaris-13 Space Ship Ruins" width="200" height="150">
-       <img 
-       style="width: 22%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
-       src="Polaris - 13/Polaris 13 - Meteor Building.png" 
-       alt="Polaris-13 Meteor Building" width="200" height="150" >
-     </div>
+       <p>I began by planning the tutorial level in Dungeon Scrawl, which made it easy to visualise the zone hierarchy and map out an understandable structure. 
+        My aim was to cover every core mechanic early so players aren't left confused during the main game, keeping room readability clear from the start. </p>
 
-     <div class= "content-imagerow"> 
-       <img 
-       style="width: 22%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-       src="Polaris - 13/Polaris 13 - Parkour Islands.png" 
-       alt="Polaris-13 Parkour Islands" width="200" height="150"> 
-       <img 
-       style="width: 22%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-       src="Polaris - 13/Polaris 13 - Goober Asteroid.png" 
-       alt="Polaris-13 Goober Asteroid" width="200" height="150" >
-     </div>
-     <p>The Points of Interest are key locations that can be found by players often through portals that spawn around the ship amongst the debris.
-        They offer a mix of different encounter types with some including skill-based challenges such as parkour and others being more exploration-driven.
-        These points of interest consist of:</p>
-     <li>Orbit Puzzle - A puzzle that blends both gravity and anti-gravity movement to navigate orbiting debris with loot being rewarded in the centre.</li>
-     <li>Space Ship Ruins - An exploration-driven encounter that has hidden chests for players to discover as well as enemies to evade.</li>
-     <li>Meteor Building - A building in disarray that gives the player more information on the game's background story as well as items and loot. </li>
-     <li>Parkour Islands - A challenging anti-gravity parkour experience that requires player awareness to avoid floating meteors and rewards the players with
-        high-tier loot.</li>
-     <li>Goober Asteroid - An asteroid that can spawn alongside the ship covered in enemies and does not give the player any form of positive reward.</li>
-     <p>While creating the points of interest I wanted to create a diverse set of experiences that kept each encounter unique and prevented the points of interest from
-        feeling similar to each other. </p>
+       <div class= "content-bigimage"> 
+        <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Tutorial Room 1.png" 
+       alt="Ernest and Agatha's - Gramaphone" width="630" height="400"> 
+       </div>
 
-     <h6>Trailer</h6>
+       <div class= "content-bigimage"> 
+        <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Gravity Room.png" 
+       alt="Ernest and Agatha's - Gramaphone" width="630" height="400"> 
+       </div>
+
+       <p>The first area features a centre room with a crafting station, a chest, and decorative props like benches and plants. It introduces basic movement and 
+        thruster use by asking players to parkour up to the chest, creating clear verticality right away. After grabbing and drinking a bottle of water from inside, 
+        the door to the gravity chamber opens. Inside, players navigate zero gravity to collect the materials needed to craft a grappling hook, which teaches anti gravity
+        movement. The exit door unlocks after the grappling hook has been made.</p>
+
+       <div class= "content-bigimage"> 
+        <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Hallway.png" 
+       alt="Ernest and Agatha's - Gramaphone" width="630" height="400"> 
+       </div>
+
+       <p>Once the hallway door opens, alarms start blaring to signal that the station is under attack, immediately raising the encounter tension. As the player moves 
+        down the corridor past boxes scattered across the floor, they find the far door malfunctioning and refusing to open fully. Just through the gap, the player is
+        able to see a force gun, which can be pulled through with the grappling hook and used to force the door open.  </p>
+
+       <div class= "content-bigimage"> 
+        <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Outside.png" 
+       alt="Ernest and Agatha's - Gramaphone" width="630" height="400"> 
+       </div>
+
+       <p>The final area is the destroyed ship bay, which is filled with enemies and asks the player to jump across floating debris to reach the ship and escape. It brings together 
+        zero gravity movement and managing threats, using hazard telegraphing and combat pressure to test what they have learned. Once they get close to the ship, they exit the 
+        tutorial and are free to start the main game.</p>
+
+     <h6>Tutorial Walkthrough</h6>
+
+     <div class="video-container">
+     <iframe width="560" height="315"
+      src="https://www.youtube.com/embed/ShuURRu2vfE"
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+    </div> 
+
+    <h6>The Crafting System</h6>
+
+    <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - ObsidianCraftingTree.png" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
+
+       <p>I started by building the crafting tree in Obsidian, as it let me link nodes directly and leave notes on each one. That made it easy
+        to map out which materials every item needed, spot which resources were used most often, and handle resource balancing by deciding how 
+        rare each item should be. Grouping related items together also kept the overall progression structure clear and easy to manage. </p>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 35%; height: auto; max-height: 550px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - CraftingItem.png" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
+
+       <p>I then began setting up the items in Unity using the crafting system built by one of the project's programmers. I had to make sure 
+        the item meshes and textures aligned properly, configure each crafting recipe, and define how much space items took in the player's 
+        inventory. This meant handling asset integration and acting as a bridge between art and programming through pipeline coordination to
+        bring the crafting system to life. </p>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Crafting Ingots.gif" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
+
+       <p>We wanted the crafting system to stay easy and straightforward, taking heavy inspiration from Subnautica's crafting layout for strong system 
+        readability. Shown above is the process players follow to craft iron from meteors gathered outside, keeping the gathering and crafting loop 
+        clarity straightforward.</p>
+    
+    <h6>Setting Up Player Animations</h6>
+
+    <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Mixamo Anim.gif" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
+
+       <p>The game's character models and most of the animations were created by the team's artists, however, due to time constraints, they were unable to finish every required animation, 
+       such as an idle for floating in space. To maintain animation coverage and character readability, I sourced the missing animations on Mixamo and brought them into Unity using the 
+       website's automatic rigging system.</p>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Polaris - 13/Polaris 13 - Animation Tree.png" 
+       alt="Polaris 13 - Orbit Puzzle" width="630" height="400"> 
+       </div>
+
+       <p>Once all the animations were in Unity, my next task was hooking them up to the rigged character model using a blend tree in Unity's animation pipeline. I chose a blend tree to
+         keep animation transitions smooth and allow for a seamless integration of each of the animation states.</p>
+
+     <h6>Game Trailer</h6>
 
      <div class="video-container">
      <iframe width="560" height="315"
@@ -389,7 +938,6 @@
     </iframe>
     </div> 
 
-    <p>To download and try out Polaris-13 for yourself please click <a href="https://george-chapple.itch.io/polaris-13" target="HERE">HERE</a></p>
 
     <button type="button" onclick="location.href='index.html'" class="content-BackButton"><b>BACK TO RECENT PROJECTS</b></button>
      
