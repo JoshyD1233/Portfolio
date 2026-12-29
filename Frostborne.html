@@ -125,6 +125,7 @@
          .content-text h3 {
             margin: 0%;
             margin-top: 5%;
+            margin-bottom: -5%;
             color: white;
             font-size: 40px;
             padding-left: 155px;
@@ -136,7 +137,7 @@
             margin: 0%;
             margin-top: 5%;
             color: white;
-            font-size: 40px;
+            font-size: 35px;
             padding-left: 155px;
             padding-right: 200px;
             align-items: left;
@@ -243,12 +244,146 @@
             text-align: center;
             line-height: 40px;
         }
+      /* Scroll Image Box */
+        .carousel-container {
+         position: relative;
+         margin: auto;
+         align-items: center;
+         box-sizing: border-box;
+
+        }
+
+        .carousel-track {
+         display: flex;             
+         flex-direction: column;     
+         align-items: center;        
+         justify-content: center;    
+         padding-bottom: 5px;
+         padding-top: 5px;
+         gap: 5px;
+        }
+
+        .carousel-slide {
+         display: none;
+         width: 100%;
+         max-width: 100%;
+         height: auto;
+        }
+
+        .carousel-slide.active {
+         display: block;
+        }
+
+        .carousel-btn {
+         position: absolute;
+         top: 7%;
+         transform: translateY(300%);
+         background-color: rgba(0, 0, 0, 0.6);
+         color: white;
+         border: none;
+         padding: 12px 16px;
+         cursor: pointer;
+         font-size: 18px;
+         border-radius: 50%;
+         z-index: 10;
+         transition: background-color 0.2s ease;
+        }
+
+        .carousel-btn:hover {
+         background-color: rgba(0, 0, 0, 0.9);
+        }
+
+
+        .prev {
+         left: 18%;
+        }
+
+        .next {
+         right: 18%;
+        }
+
+  /* Stickers */
+        .sticker-layer {
+          position: absolute;
+          inset: 0;
+          pointer-events: none;
+          z-index: 10;
+        }
+
+        .sticker {
+         --rot: 0deg;
+         --scale: 1.2;
+         --lift-y: 0px;
+         --flip-x: 1;
+         --flip-y: 1;
+         position: absolute;
+         top: var(--top, 10%);
+         left: var(--left, auto);
+         right: var(--right, auto);
+         width: 105px;
+         height: auto;
+         pointer-events: auto;
+         user-select: none;
+         cursor: pointer;
+         transform:
+         translate(var(--tx, 0px), calc(var(--ty, 0px) + var(--lift-y)))
+         rotate(var(--rot))
+         scale(calc(var(--scale) * var(--flip-x)), calc(var(--scale) * var(--flip-y)));
+         transform-origin: center;
+         transition:
+         transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1),
+         filter 0.25s ease;
+
+         filter:
+
+         drop-shadow(0 0 5px #000000)
+         drop-shadow(2px 5px 8px rgba(0, 0, 0, 0.35));
+         
+        }
+
+        .sticker:hover {
+         --scale: 1.5;
+         --rot: 0deg;
+         --lift-y: -3px;
+         z-index: 20;
+         filter:
+         drop-shadow(0 0 5px #ffffff)
+         drop-shadow(6px 14px 18px rgba(0, 0, 0, 0.45));
+        }
+
+        .sticker:active {
+         --scale: 1.2;
+         --lift-y: 1px;
+         transition-duration: 0.1s;
+        }
+
+        .sticker--solid {
+         border: 3.5px solid #ffffff;
+         filter: none;
+         box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.35);
+        }
+
+        .sticker--solid:hover {
+         filter: none;
+         box-shadow: 6px 14px 18px rgba(0, 0, 0, 0.45);
+        }
+
+        .sticker--solid:active {
+         filter: none;
+         box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        @media (max-width: 1180px) {
+        .sticker-layer {
+         display: none;
+        }
+        }
 
         
-
     </style>
 </head>
 <body>
+
 
     <div id="banner">
         <h1>Josh Davies</h1>
@@ -265,68 +400,358 @@
     </div>
         
     </div>
+    <div class="sticker-layer" aria-hidden="true">
+
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 380px; --left:7.5%; --rot: 30deg; --flip-x: -1; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 760px; --left: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 1140px; --left: 7.5%; --rot: -20deg; --flip-x: -1; scale: 2.5">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 1520px; --left:7.5%; --rot: 30deg; --flip-x: -1; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 1900px; --left: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 2280px; --left: 7.5%; --rot: -20deg; --flip-x: -1; scale: 2.5">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 2660px; --left:7.5%; --rot: 30deg; --flip-x: -1; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 3040px; --left: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 3420px; --left: 7.5%; --rot: -20deg; --flip-x: -1; scale: 2.5">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 3800px; --left:7.5%; --rot: 30deg; --flip-x: -1; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 4180px; --left: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 4560px; --left: 7.5%; --rot: -20deg; --flip-x: -1; scale: 2.5">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 4940px; --left:7.5%; --rot: 30deg; --flip-x: -1; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 5320px; --left: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 5700px; --left: 7.5%; --rot: -20deg; --flip-x: -1; scale: 2.5">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 6080px; --left:7.5%; --rot: 30deg; --flip-x: -1; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 6460px; --left: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 6840px; --left: 7.5%; --rot: -20deg; --flip-x: -1; scale: 2.5">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 7220px; --left:7.5%; --rot: 30deg; --flip-x: -1; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 7600px; --left: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 7980px; --left: 7.5%; --rot: -20deg; --flip-x: -1; scale: 2.5">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 8360px; --left:7.5%; --rot: 30deg; --flip-x: -1; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 8740px; --left: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 9120px; --left: 7.5%; --rot: -20deg; --flip-x: -1; scale: 2.5">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 9500px; --left:7.5%; --rot: 30deg; --flip-x: -1; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 9880px; --left: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 10260px; --left: 7.5%; --rot: -20deg; --flip-x: -1; scale: 2.5">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 10640px; --left:7.5%; --rot: 30deg; --flip-x: -1; scale: 2">
+
+
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 380px; --right:7.5%; --rot: -30deg; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 760px; --right: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 1140px; --right: 7.5%; --rot: 20deg; scale: 2.5;">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 1520px; --right:7.5%; --rot: -30deg; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 1900px; --right: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 2280px; --right: 7.5%; --rot: 20deg; scale: 2.5;">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 2660px; --right:7.5%; --rot: -30deg; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 3040px; --right: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 3420px; --right: 7.5%; --rot: 20deg; scale: 2.5;">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 3800px; --right:7.5%; --rot: -30deg; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 4180px; --right: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 4560px; --right: 7.5%; --rot: 20deg; scale: 2.5;">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 4940px; --right:7.5%; --rot: -30deg; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 5320px; --right: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 5700px; --right: 7.5%; --rot: 20deg; scale: 2.5;">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 6080px; --right:7.5%; --rot: -30deg; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 6460px; --right: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 6840px; --right: 7.5%; --rot: 20deg; scale: 2.5;">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 7220px; --right:7.5%; --rot: -30deg; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 7600px; --right: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 7980px; --right: 7.5%; --rot: 20deg; scale: 2.5;">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 8360px; --right:7.5%; --rot: -30deg; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 8740px; --right: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 9120px; --right: 7.5%; --rot: 20deg; scale: 2.5;">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 9500px; --right:7.5%; --rot: -30deg; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 9880px; --right: 7.5%; scale: 2">
+<img src="Frostborne/Frostborne - Bow.png" alt="" class="sticker" style="--top: 10260px; --right: 7.5%; --rot: 20deg; scale: 2.5;">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 10640px; --right:7.5%; --rot: -30deg; scale: 2">
+>
+    </div>
 
     <div class= "center-box"> 
 
       <div class= "content-text"> 
         <h1>Frostborne</h1>
         <h2>Single Player, Viking Level Whitebox</h2>
-        <p>This is a white box that I created as part of the second assignment for my Level Design module at university.
-             This was a two person module with each team member taking on a level each for a theme and narrative of their choosing.
-              My level was the second level of our 'Viking adventure' narrative.</p>
 
-        <h3>The Story</h3>
+        <div class= "content-imagerow"> 
+        <img 
+        style="width: 30%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Frostborne/Frostborne - TopDown.png" 
+        alt="Frostborne TopDown" width="300" height="200" >
+        <img 
+        style="width: 35%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;"  
+        src="Frostborne/Frostborne - Boat.png" 
+        alt="Frostborne Boat" width="300" height="200" >
+        </div>
+        <div class= "content-imagerow"> 
+        <img 
+        style="width: 35%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Frostborne/Frostborne - StorageHut.png" 
+        alt="Athens Overview" width="300" height="200" >
+        <img 
+        style="width: 30%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Frostborne/Frostborne - Village.png" 
+        alt="Athens TopDown" width="300" height="200" >
+        </div>
+
+        <p>This is a white-box (blockout) that I created as part of the second assignment for my Level Design module at university. It was a two-person 
+            collaborative project, with each team member taking ownership of a separate level based on a shared theme and narrative. My level served as 
+            the second stage of our 'Viking adventure'.</p>
+
+        <h3>Development Blog</h3>
+        
+        <h4>Week 1 - Initial Planning</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Frostborne/Frostborne - Mood Board.png" 
+       alt="Frostborne - Mood Board" width="630" height="400"> 
+       </div>
+
+        <p>First off, we went away and created individual mood boards to explore the visual direction, aesthetics, and themes for our game. 
+            We then came back together to review and compile them into a single unified reference board built around the themes we agreed on. 
+            We decided to lean heavily into Viking culture and mythology to form the backbone of our world-building and level design. Key examples 
+            include the weapons and architectural structures selected, both drawn directly from the technology and building techniques available 
+            between 800 and 1050 AD.</p>
+
+        <h4>Week 2 - Dungeon Scrawl Map</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Frostborne/Frostborne - DungeonScrawl1.png" 
+       alt="Frostborne DungeonScrawl1" width="630" height="400"> 
+       </div>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Frostborne/Frostborne - DungeonScrawl2.png" 
+       alt="Frostborne DungeonScrawl2" width="630" height="400"> 
+       </div>
+
+       <p>Once a narrative was in place, I started mapping out a rough top-down layout for the levels using Dungeon Scrawl. 
+        This really helped me plan not only architectural structures and obstacles to challenge the player, but also enemy 
+        placement and patrol paths creating encounter pacing that stays challenging while still letting skilled players bypass 
+        or minimise combat.</p>
+        
+        <h4>Week 3 - Landscape layout</h4>
 
         <div class= "content-bigimage"> 
-        <img 
-        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-        src="Frostborne/Frostborne - Boat.png" 
-        alt="Frostborne Boat" width="630" height="300"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Frostborne/Frostborne - UnrealEngine1.png" 
+       alt="Frostborne UnrealEngine1" width="630" height="400"> 
+       </div>
+
+       <p>After concepting the village layout in Unreal Engine, I began prototyping the terrain and landscape. I eventually 
+        decided to place the village on elevated ground so the player can always look up to clearly visualise their goal. 
+        Doing this created a strong landmark and focal point that maintains clear sightlines and spatial orientation as the 
+        player works through the opening section of the level.</p>
+
+       <h4>Week 4 - Forest Maze</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Frostborne/Frostborne - UnrealEngine2.png" 
+       alt="Frostborne UnrealEngine2" width="630" height="400"> 
+       </div>
+
+       <p>Once that was done, I built a forest section that the player has to navigate in the form of a maze. Doing this encourages
+         exploration and environmental immersion, with enemies and obstacles included to challenge the player and pace their progression.</p>
+
+        <h4>Week 5 - Populating The Space</h4>
+
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Frostborne/Frostborne - PrePlaytest1.png" 
+       alt="Frostborne PrePlaytest1" width="630" height="400"> 
+       </div>
+
+         <p>Before playtest 1, I populated the space with simple blockout buildings matching the aesthetics of Viking villages. Alongside that,
+             I added a dock as the player's starting point and placed a few small camps around the map to eventually house enemies. My main goal 
+             for playtest 1 was to confirm that players could immediately recognise the Viking setting through environmental storytelling and 
+             spatial composition. </p>
+
+
+        <h4>Week 6 - Playtest 1</h4>
+
+        <div class="carousel-container" data-index="0">
+  <button class="carousel-btn prev" onclick="changeSlide(this, -1)">&#10094;</button>
+  
+  <div class="carousel-track">
+    <img style="width: 68%; height: auto; max-height: 400px; border: 5px solid #000000; box-sizing: border-box;" src="Frostborne/Frostborne - Playtest1IMG1.png" class="carousel-slide active" alt="Playtest1IMG1">
+    <img style="width: 68%; height: auto; max-height: 400px; border: 5px solid #000000; box-sizing: border-box;"  src="Frostborne/Frostborne - Playtest1IMG2.png" class="carousel-slide" alt="Playtest1IMG2">
+    <img style="width: 68%; height: auto; max-height: 400px; border: 5px solid #000000; box-sizing: border-box;" src="Frostborne/Frostborne - Playtest1IMG3.png" class="carousel-slide" alt="Playtest1IMG3">
+    <img style="width: 68%; height: auto; max-height: 400px; border: 5px solid #000000; box-sizing: border-box;" src="Frostborne/Frostborne - Playtest1IMG4.png" class="carousel-slide" alt="Playtest1IMG4">
+    <img style="width: 68%; height: auto; max-height: 400px; border: 5px solid #000000; box-sizing: border-box;" src="Frostborne/Frostborne - Playtest1IMG5.png" class="carousel-slide" alt="Playtest1IMG5">
+  </div>
+
+  <button class="carousel-btn next" onclick="changeSlide(this, 1)">&#10095;</button>
+</div>
+        
+       <p>We took part in both playtests throughout the design process to flesh out our level ideas and concepts. From the feedback, 
+        I took away these key areas for iterative improvement:</p>
+        <li>Refine the visual theming and environmental storytelling, as just over a third of players did not realise the level was set around Vikings.</li>
+        <li>Make the goal clearer through stronger signposting and focal points, since many testers were unsure of their objective.</li>
+        <li>Add more gameplay mechanics and structures to strengthen immersion and spatial flow. </li>
+        <li>Revisit building and structure scale and proportions, which felt unrealistic during blockout testing. </li>
+        <li>Fix out of bounds bugs that let players leave the playable area and skip sections of the level.</li>
+        
+       <h4>Week 7 - Implementing Changes</h4>
+
+       <h4>Before</h4>
+       
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Frostborne/Frostborne - Playtest1ChangeBefore.png" 
+       alt="Frostborne PrePlaytest1" width="630" height="400"> 
+       </div>
+
+       <h4>After</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Frostborne/Frostborne - Playtest1ChangeAfter.png" 
+       alt="Frostborne PrePlaytest1" width="630" height="400"> 
+       </div>
+
+       <p>One of the main takeaways from playtest 1 was that players were struggling to find their way through the forest maze. Often, this pushed playtime past 15 minutes for new players. 
+        To bring the pacing closer to the 10 minute mark, I reshaped the forest section into a more linear route to improve spatial flow and navigation. I did this by thickening the tree line, 
+        which also gave the forest a more daunting and suffocating environmental density. </p>
+
+       <h4>Week 8 - Adding Enemies and Items</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Frostborne/Frostborne - EnemiesandHealth.png" 
+       alt="Frostborne PrePlaytest1" width="630" height="400"> 
+       </div>
+
+       <p>To prepare for the second playtest, I added enemies along with health and ammunition pickups. While the first playtest focused on testing the level layout and navigation, 
+        playtest 2 aimed to test the more interactive elements of the level. This let me evaluate and tune encounter pacing, resource placement, and overall difficulty balancing based 
+        on player feedback.</p>
+
+       <h4>Week 9 - Additional buildings</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Frostborne/Frostborne - VillageandBuildings.png"
+       alt="Frostborne VillageandBuilding" width="630" height="400"> 
+       </div>
+
+       <p>Before the second playtest, I added more themed buildings to fill out the space around the village. I wanted this to strengthen environmental storytelling, immersion, and 
+        the sense of scale behind the rival Viking settlement. Key additions included:</p>
+        
+        <li>A lookout tower on the ramp leading up to the village to add verticality, create sightline pressure, and challenge players on the climb</li>
+        <li>A market area to the left of the village entrance offering extra ammunition and health pickups as an optional risk and reward route, guarded by enemies that players could otherwise avoid.</li>
+
+       <h4>Week 10 - Playtest 2</h4>
+
+        <div class="carousel-container" data-index="0">
+        <button class="carousel-btn prev" onclick="changeSlide(this, -1)">&#10094;</button>
+  
+        <div class="carousel-track">
+        <img style="width: 68%; height: auto; max-height: 400px; border: 5px solid #000000; box-sizing: border-box;" src="Frostborne/Frostborne - Playtest2IMG1.png" class="carousel-slide active" alt="Playtest2IMG1">
+        <img style="width: 68%; height: auto; max-height: 400px; border: 5px solid #000000; box-sizing: border-box;" src="Frostborne/Frostborne - Playtest2IMG2.png" class="carousel-slide" alt="Playtest2IMG2">
+        <img style="width: 68%; height: auto; max-height: 400px; border: 5px solid #000000; box-sizing: border-box;" src="Frostborne/Frostborne - Playtest2IMG3.png" class="carousel-slide" alt="Playtest2IMG3">
+        <img style="width: 68%; height: auto; max-height: 400px; border: 5px solid #000000; box-sizing: border-box;" src="Frostborne/Frostborne - Playtest2IMG4.png" class="carousel-slide" alt="Playtest2IMG4">
+        <img style="width: 68%; height: auto; max-height: 400px; border: 5px solid #000000; box-sizing: border-box;" src="Frostborne/Frostborne - Playtest2IMG5.png" class="carousel-slide" alt="Playtest2IMG5">
         </div>
-        <p>In our narrative you play as a lone Viking warrior whose village was attacked in the first level once you get to my level the narrative
-         becomes one of revenge as said Viking lands on the shores of the village belonging to the Vikings that raided his village with one single aim, to avenge his lost people.</p>
 
-         <div class= "content-bigimage"> 
-        <img 
-        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-        src="Frostborne/Frostborne - Hill.png" 
-        alt="Frostborne Hill" width="630" height="300"> 
-        </div>
-        <p>You work your way through the forest, sneaking past and/or slaying enemies all along the way, upon moving through the forest and through 
-            the remainder of the level you reach the end where you make a decision on whether to spare the remaining enemy Vikings or slay them. Each choice gives a different ending.</p>
+        <p>During playtest 2, I wanted feedback on how players interacted with the additions made since playtest 1 and how they affected overall playtime. I also wanted to see how daunting the climb to the village felt, 
+            along with what quality of life improvements were needed, such as checkpoints and extra health pickups. Key takeaways included:</p>
+        
+        <li>Level pacing improved, though some players still took over 10 minutes to finish, so the route length still needed trimming.</li>
+        <li>Aside from placeholder modern weapons on enemies, which were replaced later, the themed buildings worked well for the Viking aesthetic and could be built upon further.</li>  
+        <li>Stronger visual signposting was needed to make key buildings and landmarks clearer and reduce navigation confusion.</li>
+        <li>Extra checkpoints would protect progression, especially in the forest maze, where players were losing long stretches of progress before reaching the next save point.</li>
+        <li>The playtest 1 bugs were resolved, though a few texture issues remained and level scale still felt slightly oversized for a couple of testers.</li>
 
-        <h4>Image Collage</h4>
-
-        <div class= "content-imagerow"> 
-        <img 
-        style="width: 30%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-        src="Frostborne/Frostborne - StorageHut.png" 
-        alt="Frostborne StorageHut" width="300" height="175" >
-        <img 
-        style="width: 35%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-        src="Frostborne/Frostborne - LookoutCamp.png" 
-        alt="Frostborne LookoutCamp" width="300" height="175" >
+        <button class="carousel-btn next" onclick="changeSlide(this, 1)">&#10095;</button>
         </div>
 
-        <div class= "content-imagerow"> 
-        <img 
-        style="width: 35%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
-        src="Frostborne/Frostborne - Village.png" 
-        alt="Frostborne Village" width="300" height="175" >
-        <img 
-        style="width: 30%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
-        src="Frostborne/Frostborne - Stones.png" 
-        alt="Frostborne Stones" width="300" height="175" >
+        <h4>Week 11 - Checkpoints</h4>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Frostborne/Frostborne - SavePoint.png" 
+       alt="Frostborne SavePoint" width="630" height="400"> 
+       </div>
+
+       <p>Following on from playtest 2, I wanted to add extra checkpoints to protect progression and give them a more recognisable look so players would not accidentally walk past them. To do that, I turned the 
+        checkpoints into large rocks with the Norse symbol of courage painted onto them using a decal. This gave me clear signposting that made the checkpoints far more noticeable while keeping to the Viking 
+        theming. Adding two more checkpoints smoothed out checkpoint pacing and made failure less punishing.</p>
+
+        <h4>Week 12 - Burn Mechanic and Signs</h4>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Frostborne/Frostborne - TreeStump.png" 
+       alt="Frostborne TreeStump" width="630" height="400"> 
+       </div>
+
+       <p>I added the burn mechanic to bring extra depth to the gameplay so players were not just running around and shooting enemies. Large tree stumps placed around the level act as interactive
+         obstacles that players clear by holding their torch and interacting with them. Following playtest 2 feedback, I also added signposts to strengthen navigation and spatial guidance 
+         through the forest section.</p>
+
+        <h4>Week 13  - Creating the Ending</h4>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Frostborne/Frostborne - Stones.png" 
+       alt="Frostborne Ending" width="630" height="400"> 
+       </div>
+
+       <p>One of the final steps before wrapping up this project was deciding how to resolve the level. I wanted to tie the climax into one of two endings to give players extra replay value at the finish. 
+        Both options are framed on two large standing stones bearing different Viking runes, starting with the rune of justice. Selecting the rune of justice triggers a revenge path where the player slays 
+        the rest of the village for what happened to their own settlement. The other option is the rune of love, which resolves the level by sparing everyone still alive in the village.</p>
+
+        <h4>Week 14 - Final Additions</h4>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Frostborne/Frostborne - FinalTouches.png" 
+       alt="Frostborne FinalTouches" width="630" height="400"> 
+       </div>
+
+       <p>My final additions to the project were mostly cosmetic polish after the level ending was locked in. Key examples include:
+
+        <li>Replacing placeholder guns with bows and machetes with axes for both the player and enemies, complete with matching audio.</li>
+        <li>Adding proper fire animations and dynamic lighting to campfires to bring focal points and atmosphere to enemy camps.</li>
+        <li>Placing small patches of grass as soft cover so players can break sightlines and hide from enemy vision cones.</li>
+       </p>
+
+       <h4>Video Walkthrough</h4>
+
+       <div class="video-container">
+        <iframe width="560" height="315"
+         src="https://www.youtube.com/embed/mzjZCS9uMho"
+         title="YouTube video player"
+         frameborder="0"
+         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+         allowfullscreen>
+        </iframe>
         </div>
 
-        <p>For the full development blog of this project please click <a href="https://www.behance.net/gallery/228262185/Frostborne-Level-White-Box" target="HERE">HERE</a></p>
+
+
+</div>
+
 
         <button type="button" onclick="location.href='index.html'" class="content-BackButton"><b>BACK TO RECENT PROJECTS</b></button>
      
     </div>  
 
      
-
     <script>
         const banner = document.getElementById("banner");
 
@@ -339,7 +764,21 @@
         });
     </script>
 
-    <script data-goatcounter="https://joshdavies.goatcounter.com/count"
+    <script>
+    function changeSlide(button, direction) {
+  const container = button.closest('.carousel-container');
+  const slides = container.querySelectorAll('.carousel-slide');
+  let currentIndex = parseInt(container.dataset.index || '0', 10);
+
+  slides[currentIndex].classList.remove('active');
+  currentIndex = (currentIndex + direction + slides.length) % slides.length;
+  slides[currentIndex].classList.add('active');
+
+  container.dataset.index = currentIndex;
+}
+  </script>
+
+  <script data-goatcounter="https://joshdavies.goatcounter.com/count"
         async src="//gc.zgo.at/count.js"></script>
 
 </body>
