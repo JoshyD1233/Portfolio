@@ -104,10 +104,11 @@
 
         .content-text h1 {
             margin: 0%;
-            margin-top: 45%;
+            margin-top: 25%;
             color: white;
             font-size: 40px;
-            text-align: center;
+            text-align: left;
+            padding-right: 325px;
         }
 
         .content-text h2 {
@@ -115,6 +116,7 @@
             color: #8B7740;
             font-size: 15px;
             text-align: center;
+            padding-right: 325px;
         }
 
          .content-text h3 {
@@ -172,38 +174,30 @@
         }  
   
         .content-imageleft {
-            display: flex;            
-            flex-direction: row;            
-            justify-content: flex-end;     
-            gap: 15px;
-            padding-bottom: 5px;
-            margin: 0%;
-            margin-top: 2%;
-            color: rgb(182, 182, 182);
-            padding-left: 155px;
-            padding-right: 155px;
-            align-items: flex-start;
-            font-size: 13px;
-            box-sizing: border-box;
+            display: flex;
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: flex-start;
+          gap: 20px;
+          padding: 5px clamp(16px, 6vw, 155px);
+          margin: 2% 0 0;
+          color: rgb(182, 182, 182);
+          font-size: 13px;
 
         }
 
         .content-imageright {
-            display: flex;            
-            flex-direction: row;            
-            justify-content: flex-end;     
-            gap: 15px;
-            padding-bottom: 5px;
-            margin: 0%;
-            margin-top: 2%;
-            color: rgb(182, 182, 182);
-            padding-left: 155px;
-            padding-right: 155px;
-            align-items: flex-start;
-            font-size: 13px;
-            box-sizing: border-box;
-
-        }
+          display: flex;
+          flex-direction: row;
+          justify-content: space-between;
+          align-items: flex-start;
+          gap: 20px;
+          padding: 5px clamp(16px, 6vw, 155px);
+          margin: 2% 0 0;
+          color: rgb(182, 182, 182);
+          font-size: 13px;
+        
+}
 
         .video-container {
             position: relative;
@@ -266,6 +260,26 @@
             line-height: 40px;
         }
         
+        .email-icon {
+        margin-top: -75px;
+         width: 60px;
+         height: auto;
+         flex-shrink: 0;
+         display: block;
+         margin-left: 35%;
+         cursor: pointer;
+        }
+
+        .email-icon2 {
+        margin-top: -57px;
+         width: 60px;
+         height: auto;
+         flex-shrink: 0;
+         display: block;
+         margin-left: 55%;
+         scale: 0.9;
+         cursor: pointer;
+        }
         
 
 
@@ -287,24 +301,33 @@
     <a href="index.html" class="invisible-home-link" title="Go to Homepage"></a> <a href="index.html" class="invisible-home-link" title="Go to Homepage"></a>
 
     </div>
-
-     <div class=""> </div>
         
     </div>
 
     <div class= "center-box"> 
-
       <div class= "content-text"> 
         <h1>Hi, I'm Josh Davies</h1>
         <h2>Gameplay/Level Designer</h2>
-    
       </div>
+      <img class= "email-icon"
+       src="About Me/About Me - EmailIcon.png" 
+       alt="Email Button"
+       role="button"
+       tabindex="0"
+       onclick="window.location.href='index.html#contact'">
+      <img class= "email-icon2" 
+      src="About Me/About Me - Linkedin Icon.png" 
+      alt="LinkedIn Button"
+      role="button"
+      tabindex="0"
+      onclick="window.open('https://www.linkedin.com/in/josh-davies-a82033200/')" >
 
       <div class= "content-imageright">
-
-      <h3>I am a Cheltenham (UK) based Video Game Design graduate looking for his first job in the games industry. I'm looking to specialise in Level Design but have
+       
+        <h3>I am a Cheltenham (UK) based Video Game Design graduate looking for his first job in the games industry. I'm looking to specialise in Level Design but have
         worked on projects over the course of my degree where I have created game mechanics and 3D assets using 3ds Max. <br><br>I am currently working as a Dog Holiday Coordinator
-        for Barking Mad Cotswolds and have been for the last 6 years.</h3> 
+        for Barking Mad Cotswolds and have been for the last 6 years.</h3>
+       
         <img 
        style="max-height: 255px; display: block; border: 5px solid #000000; box-sizing: border-box;"
        src="About Me/About Me - Cover.jpeg" 
@@ -312,7 +335,7 @@
        <img>
        </div>
 
-       <div class= "content-imageright">
+       <div class= "content-imageleft">
          <img 
        style="max-height: 255px; display: block; border: 5px solid #000000; box-sizing: border-box;"
        src="About Me/About Me - Tennis.jpg" 
