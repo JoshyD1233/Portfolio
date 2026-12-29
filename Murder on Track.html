@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    /* Titillium Font */
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@200;300;400;600;700;900&display=swap" rel="stylesheet">
+
+    /* Website Tab Text */
+    <title>Josh Davies // Portfolio // Murder on Track</title>
+
+    <style>
+        body {
+            background-color: #071136; 
+            background-size: auto; 
+            background-repeat: no-repeat;
+            background-attachment: fixed; 
+            margin: 0;
+            font-family: 'Outfit', sans-serif;
+            z-index: 0;
+            font-family: "Titillium Web", sans-serif;
+        }
+
+        /* Banner Text */
+        
+        #banner h1 {
+            margin: 0%;
+            font-size: 80px;
+            color: white;
+            margin-top: -25px;
+
+        }
+
+        #banner h2 {
+            padding-left: 55px;   
+            padding-bottom: 50px;    
+            margin: -1%;
+            font-size: 30px;
+            color: #8B7740;
+        }     
+
+        #banner {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 200px;
+
+            background-image: url('Home Page/Portfolio Hero Banner.png');
+            background-size: cover;
+            background-position: center;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+
+            transition: transform 0.4s ease;
+            z-index: 1000;
+        }
+
+
+        #banner.hide {
+            transform: translateY(-100%);
+        }
+
+       .invisible-home-link {
+            position: absolute;
+            top: 0%;
+            left: 37%;
+            width: 500px; 
+            height: 80%;
+            background:transparent; 
+            cursor: pointer;
+        } 
+        
+        .bannerbuttons {
+          display: flex;
+          justify-content: center; 
+          align-items: center;
+          gap: 300px;
+          margin-left: 13%;
+          margin-right: 15%;
+        }
+
+        .center-box {
+            width: 50%;
+            max-width: 960px;
+            min-width: 350px;
+            min-height: 100vh;        
+            margin: 0 auto;           
+            background: #15204a;      
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+}
+
+        .content-text h1 {
+            margin: 0%;
+            margin-top: 20%;
+            color: white;
+            font-size: 40px;
+            padding-left: 155px;
+            padding-right: 200px;
+            align-items: left;
+        }
+
+        .content-text h2 {
+            margin: 0%;
+            color: #8B7740;
+            font-size: 15px;
+            padding-left: 155px;
+            padding-right: 200px;
+            align-items: left;
+        }
+
+         .content-text h3 {
+            margin: 0%;
+            margin-top: 5%;
+            color: white;
+            font-size: 40px;
+            padding-left: 155px;
+            padding-right: 200px;
+            align-items: left;
+        }
+
+        .content-text h4 {
+            margin: 0%;
+            margin-top: 5%;
+            color: white;
+            font-size: 40px;
+            padding-left: 155px;
+            padding-right: 200px;
+            align-items: left;
+        }
+
+        .content-text h5 {
+            margin: 0%;
+            margin-top: 5%;
+            color: white;
+            font-size: 40px;
+            padding-left: 155px;
+            padding-right: 200px;
+            align-items: left;
+        }
+
+        .content-text h6 {
+            font-size: 40px;
+            text-align: center; 
+            color: white;
+            padding-right: px;
+            margin-bottom: 0%;
+            margin-top: 5%;
+        }
+        
+
+         .content-text p {
+            align-items: left;
+            margin: 1%;
+            color: #c6c6c6;
+            padding-left: 150px;
+            padding-right: 130px;
+        }  
+
+         .content-text li {
+            list-style-position: inside;
+            align-items: left;
+            margin: 1%;
+            color: #c6c6c6;
+            padding-left: 150px;
+            padding-right: 130px;
+        }  
+  
+        .content-bigimage {
+            display: flex;             
+            flex-direction: column;     
+            align-items: center;        
+            justify-content: center;    
+            padding-bottom: 5px;
+            padding-top: 5px;
+            gap: 5px;
+        }
+
+        .content-imagerow {
+            display: flex;             
+            flex-direction: row;     
+            align-items: center;        
+            justify-content: center;     
+            gap: 5px;
+            padding-bottom: 5px;
+        }
+
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; 
+            height: 0;
+            overflow: hidden;
+            max-width: 800px; 
+            width: 100%;
+            margin: auto;
+  
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        .content-BackButton {
+            display: block; 
+            width: 67.5%;
+            height: 40px;
+            margin: 0 auto; 
+            margin-top: 80px;
+            background: #8B7740;
+            position: relative;
+            font-size: 20px;
+            color: white;
+            text-align: center;
+            line-height: 40px;
+        }
+
+        a {
+            color: white;              
+            text-decoration: none;    
+            font-weight: bold;
+             
+            
+        }
+
+        a:hover {
+            color: grey;              
+            text-decoration: none;    
+            font-weight: bold; 
+            
+        }
+
+        /* Stickers */
+        .sticker-layer {
+          position: absolute;
+          inset: 0;
+          pointer-events: none;
+          z-index: 10;
+          
+        }
+
+        .sticker {
+         --rot: 0deg;
+         --scale: 1.2;
+         --lift-y: 0px;
+         --flip-x: 1;
+         --flip-y: 1;
+         position: absolute;
+         top: var(--top, 10%);
+         left: var(--left, auto);
+         right: var(--right, auto);
+         width: clamp(60px, 7.5vw, 105px);
+         height: auto;
+         pointer-events: auto;
+         user-select: none;
+         cursor: pointer;
+         transform:
+         translate(var(--tx, 0px), calc(var(--ty, 0px) + var(--lift-y)))
+         rotate(var(--rot))
+         scale(calc(var(--scale) * var(--flip-x)), calc(var(--scale) * var(--flip-y)));
+         transform-origin: center;
+         transition:
+         transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1),
+         filter 0.25s ease;
+
+         filter:
+
+         drop-shadow(0 0 5px #000000)
+         drop-shadow(2px 5px 8px rgba(0, 0, 0, 0.35));
+         
+        }
+
+        .sticker:hover {
+         --scale: 1.5;
+         --rot: 0deg;
+         --lift-y: -3px;
+         z-index: 20;
+         filter:
+         drop-shadow(0 0 5px #ffffff)
+         drop-shadow(6px 14px 18px rgba(0, 0, 0, 0.45));
+        }
+
+        .sticker:active {
+         --scale: 1.2;
+         --lift-y: 1px;
+         transition-duration: 0.1s;
+        }
+
+        .sticker--solid {
+         border: 3.5px solid #ffffff;
+         filter: none;
+         box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.35);
+        }
+
+        .sticker--solid:hover {
+         filter: none;
+         box-shadow: 6px 14px 18px rgba(0, 0, 0, 0.45);
+        }
+
+        .sticker--solid:active {
+         filter: none;
+         box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        @media (max-width: 1180px) {
+        .sticker-layer {
+         display: none;
+        }
+        }
+        
+
+
+
+    </style>
+</head>
+<body>
+
+    <div id="banner">
+        <h1>Josh Davies</h1>
+        <h2>Gameplay/Level Designer</h2>
+        <div class="bannerbuttons">
+        <a href="index.html">Recent Projects</a> 
+        <a href="About Me.html">About Me</a> 
+        </div>
+
+     <div class="header-container">
+
+    <a href="index.html" class="invisible-home-link" title="Go to Homepage"></a>
+
+    </div>
+        
+    </div>
+
+    <div class="sticker-layer" aria-hidden="true">
+  
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 380px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 760px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - PocketWatchSticker.png" alt="" class="sticker" style="--top: 1140px; --left: 7.5%; --rot: -7deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 1520px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 1900px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - PocketWatchSticker.png" alt="" class="sticker" style="--top: 2280px; --left: 7.5%; --rot: -7deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 2660px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 3040px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - PocketWatchSticker.png" alt="" class="sticker" style="--top: 3420px; --left: 7.5%; --rot: -7deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 3800px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 4180px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - PocketWatchSticker.png" alt="" class="sticker" style="--top: 4560px; --left: 7.5%; --rot: -7deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 4940px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 5320px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - PocketWatchSticker.png" alt="" class="sticker" style="--top: 5700px; --left: 7.5%; --rot: -7deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 6080px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 6460px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - PocketWatchSticker.png" alt="" class="sticker" style="--top: 6840px; --left: 7.5%; --rot: -7deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 7220px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 7600px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - PocketWatchSticker.png" alt="" class="sticker" style="--top: 7980px; --left: 7.5%; --rot: -7deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 8360px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 8740px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - PocketWatchSticker.png" alt="" class="sticker" style="--top: 9120px; --left: 7.5%; --rot: -7deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 9500px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 9880px; --left: 7.5%; --rot: 5deg; scale: 2">
+
+
+
+  
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 380px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 760px; --right: 7.5%; --rot: 25deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - PocketWatchSticker.png" alt="" class="sticker" style="--top: 1140px; --right: 7.5%; --rot: 7deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 1520px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 1900px; --right: 7.5%; --rot: 25deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - PocketWatchSticker.png" alt="" class="sticker" style="--top: 2280px; --right: 7.5%; --rot: 7deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 2660px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 3040px; --right: 7.5%; --rot: 25deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - PocketWatchSticker.png" alt="" class="sticker" style="--top: 3420px; --right: 7.5%; --rot: 7deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 3800px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 4180px; --right: 7.5%; --rot: 25deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - PocketWatchSticker.png" alt="" class="sticker" style="--top: 4560px; --right: 7.5%; --rot: 7deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 4940px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 5320px; --right: 7.5%; --rot: 25deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - PocketWatchSticker.png" alt="" class="sticker" style="--top: 5700px; --right: 7.5%; --rot: 7deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 6080px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 6460px; --right: 7.5%; --rot: 25deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - PocketWatchSticker.png" alt="" class="sticker" style="--top: 6840px; --right: 7.5%; --rot: 7deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 7220px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 7600px; --right: 7.5%; --rot: 25deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - PocketWatchSticker.png" alt="" class="sticker" style="--top: 7980px; --right: 7.5%; --rot: 7deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 8360px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 8740px; --right: 7.5%; --rot: 25deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - PocketWatchSticker.png" alt="" class="sticker" style="--top: 9120px; --right: 7.5%; --rot: 7deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 9500px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 9880px; --right: 7.5%; --rot: 25deg; scale: 2">
+    </div>
+
+    <div class= "center-box"> 
+
+      <div class= "content-text">
+        
+        <h1>Murder on Track</h1>
+        <h2>Single Player, Murder Mystery Experience</h2>
+
+         <div class= "content-imagerow"> 
+        <img 
+        style="width: 30%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - BloodyFootPrints2.png" 
+        alt="Rampage of the Hydra - FirstNPC" width="300" height="200" >
+        <img 
+        style="width: 35%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;"  
+        src="Murder on Track/Murder Mystery - TopDownView.png" 
+        alt="Rampage of the Hydra - FirstNPC" width="300" height="200" >
+        </div>
+        <div class= "content-imagerow"> 
+        <img 
+        style="width: 35%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - LuggageCart.png" 
+        alt="Rampage of the Hydra - FirstNPC" width="300" height="200" >
+        <img 
+        style="width: 30%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - BloodyFootPrints1.png" 
+        alt="Rampage of the Hydra - FirstNPC" width="300" height="200" >
+        </div>
+        
+        <p>This project was created for a university research study that aimed to answer the question: <b> 'Evaluating Spatial Design and Environmental 
+            Storytelling as Narrative Tools in Video Games'</b>. It works like most murder mysteries, except dialogue is kept to a minimum so players rely on 
+            environmental storytelling and interacting with the setting to piece together who committed the murder. It is a shorter piece because it makes up 
+            half of the assignment, with the other half being written work.</p>
+        <p><b>DISCLAIMER:</b> The majority of assets and textures were sourced from Unreal Engine's FAB Store </p>
+
+        <h4>Development Blog</h4>
+
+        <h4>Week 1 - Planning the Narrative</h4>
+
+        <div class= "content-bigimage"> 
+        <img 
+        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - Twine Planning.png" 
+        alt="Murder Mystery Twine Planning" width="630" height="300">
+        </div>
+    
+        <p>The first step in creating the murder mystery was planning both the layout of the narrative and the physical environment. I used Twine to 
+            map out how the story would unfold, focusing on narrative flow and how clues connect from the player's perspective. </p>
+
+        <h4>Week 2 - Starting the Whitebox</h4>
+
+        <div class= "content-bigimage"> 
+        <img 
+        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - CartWhitebox.png" 
+        alt="Murder Mystery Twine Planning" width="630" height="300">
+        </div>
+
+        <div class= "content-bigimage"> 
+        <img 
+        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - CartWhitebox2.png" 
+        alt="Murder Mystery Twine Planning" width="630" height="300">
+        </div>
+
+        <p>With the narrative created, I set out to whitebox the train carriages in Unreal Engine 5. My first step was deciding on their shape, so I went with a simple box and triangular roof,
+             a common design from the 1980s. Once that was done, I made the other two carriages along with a smaller windowless one to act as the luggage carriage for environmental storytelling.</p>
+        
+        <h4>Week 3 - Cart 1 Interior Blockout</h4>
+
+        <div class= "content-bigimage"> 
+        <img 
+        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - LowerCabinDecorInitial.png" 
+        alt="Murder Mystery Twine Planning" width="630" height="300">
+        </div>
+
+        <p>Starting with the lower class cabin, I aimed to get a simple interior layout in place that I could build on later. That meant placing seating with stiff wooden benches and candlelight, 
+            using environmental storytelling to show it was the cabin for poorer travellers, and that as a result the carriage itself lacked luxuries like electricity. </p>
+
+        <h4>Week 4 - Cart 2 Interior Blockout</h4>
+
+        <div class= "content-bigimage"> 
+        <img 
+        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - MiddleClassCabinBlockout1.png" 
+        alt="Murder Mystery Twine Planning" width="630" height="300">
+        </div>
+
+        <div class= "content-bigimage"> 
+        <img 
+        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - MiddleClassCabinBlockout2.png" 
+        alt="Murder Mystery Twine Planning" width="630" height="300">
+        </div>
+
+        <p>Following that, I moved on to blocking out the middle class carriage. It looks much closer to a standard 1980s train carriage, with seats split into cabins that each hold wooden benches and 
+            storage shelves. It also has electricity, unlike the lower class carriage, which makes the class divide obvious while letting me tuck clues and environmental hints inside enclosed spatial 
+            contrast spots that stay hidden at first glance.</p>
+
+        <h4>Week 5 - Cart 3 Interior Blockout</h4>
+
+        <div class= "content-bigimage"> 
+        <img 
+        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - UpperClassCabinBlockout.png" 
+        alt="Murder Mystery Twine Planning" width="630" height="300">
+        </div>
+
+        <p>The last of the carriages that needed blocking out was the upper class carriage. It has comfortable sofas and personal tables to show a bigger jump in luxury than the first two, using 
+            environmental storytelling and wealth cues like cigar boxes, alcohol bottles, and rugs on the floor so players immediately feel the shift in status.</p>
+
+        <h4>Week 6 - Scrolling Treeline</h4>
+
+        <div class= "content-bigimage"> 
+        <img 
+        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - ScrollingTrees.gif" 
+        alt="Murder Mystery Twine Planning" width="630" height="300">
+        </div>
+
+        <div class= "content-bigimage"> 
+        <img 
+        style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - ScrollingTileBlueprint.png" 
+        alt="Murder Mystery Twine Planning" width="630" height="300">
+        </div>
+
+        <p>With the inside of the train carriages initially blocked out, I wanted to create a sense of movement to help with immersion. To do that in a resource friendly way, 
+            I used a technique from Uncharted 2 where the train stays still and the scenery scrolls past. Breaking the environment into tiles that loop back behind a barrier 
+            keeps it endless while using minimal performance optimisation, which pairs nicely with environmental storytelling.</p>
+
+
+        <h4>Week 7 - Finalising the Exterior</h4>
+
+        <div class= "content-bigimage"> 
+        <img 
+        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - ScrollingTrees2.png" 
+        alt="Murder Mystery Twine Planning" width="630" height="300">
+        </div>
+
+        <p>With the scrolling tile setup in place, it was time to build out the scenery outside for more depth. First, I set up full moon night lighting to give the scene a creepier tone, 
+            then added two more layers to the scroll: another line of trees and a mountain layer. Slowing the mountain tile down creates parallax depth and reinforces the atmospheric lighting outside.</p>
+
+    
+        <h4>Week 8 - Finishing Cart Decor</h4>
+
+        <h3>Luggage Cart</h3>
+
+        <div class= "content-bigimage"> 
+        <img 
+        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - LuggageFinal.png" 
+        alt="Murder Mystery Twine Planning" width="630" height="300">
+        </div>
+
+        <h3>Lower Class Cabin</h3>
+
+        <div class= "content-bigimage"> 
+        <img 
+        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - LowerClassFinal.png" 
+        alt="Murder Mystery Twine Planning" width="630" height="300">
+        </div>
+
+        <h3>Middle Class Cabin</h3>
+
+        <div class= "content-bigimage"> 
+        <img 
+        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - MiddleClassFinal.png" 
+        alt="Murder Mystery Twine Planning" width="630" height="300">
+        </div>
+
+        <h3>Upper Class Cabin</h3>
+
+        <div class= "content-bigimage"> 
+        <img 
+        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - UpperClassFinal.png" 
+        alt="Murder Mystery Twine Planning" width="630" height="300">
+        </div>
+
+        <p>Week 8 went into finishing the decor inside the carriages so the narrative, environmental hints, and characters could 
+            sit naturally in the space. In the lower class cabin, I put in supporting poles to break up negative space. In the middle class cabin, 
+            I added more ceiling lighting and poles inside the compartments, and in the upper class cabin I added extra lighting and luxury
+            props to the tables. Across all three carriages, I added seat numbers and applied a simple wood texture to tie the visual cohesion together.    </p>
+        
+        <h4>Week 9 - Adding the Characters and Dialogue</h4>
+
+        <div class= "content-bigimage"> 
+        <img 
+        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - Characters.png" 
+        alt="Murder Mystery Twine Planning" width="630" height="300">
+        </div>
+
+        <div class= "content-bigimage"> 
+        <img 
+        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - Dialogue.png" 
+        alt="Murder Mystery Twine Planning" width="630" height="300">
+        </div>
+
+        <p>With the carriages designed, it was time to add the narrative elements. In the luggage carriage where players spawn, four characters give short 
+            snippets of dialogue with their alibis for the murder. To keep environmental storytelling front and centre, that is all they share, and players 
+            can also accuse a suspect to see if they got it right by pairing the clues with the deduction loop.</p>
+        
+        <h4>Week 10 - Environmental Hints and Interactables</h4>
+
+        <div class= "content-imagerow"> 
+        <img 
+        style="width: 22%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"  
+        src="Murder on Track/Murder Mystery - BloodyFootPrints1.png" 
+        alt="Murder Mystery Bloody Footprints" width="200" height="150">
+        <img 
+        style="width: 23%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"  
+        src="Murder on Track/Murder Mystery - BloodyFootPrints2.png" 
+        alt="Murder Mystery Bloody Footprints 2" width="200" height="150">
+        <img 
+        style="width: 22%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"  
+        src="Murder on Track/Murder Mystery - ExtinguishedLight.png" 
+        alt="Murder Mystery Extinguished Light" width="200" height="150">  
+        </div>
+
+        <div class= "content-imagerow"> 
+        <img 
+        style="width: 22%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - BloodyBoots.png" 
+        alt="Murder Mystery Bloody Boots" width="200" height="150">
+        <img 
+        style="width: 23%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - TicketStub.png" 
+        alt="Murder Mystery Ticket Stub" width="200" height="150">
+        <img 
+        style="width: 22%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Murder on Track/Murder Mystery - SeatBloodMark.png" 
+        alt="Murder Mystery Seat Blood Stain" width="200" height="150">  
+        </div>
+
+         <p>Lastly, I added the environmental clues to help players piece the story together and work out who did it. Those include: </p>
+         
+        <li>Bloody Footprints</li>
+        <li>Bloody Boots</li>
+        <li>Extinguished Candles</li>
+        <li>Large Blood Splatters</li>
+        <li>Ticket Stubs</li>
+
+        <p>Scattered across the three main carriages, each one can be inspected for a short line of text or zoomed in on if it is readable. 
+            Pairing those visual cues with the characters' alibis gives players what they need to solve the murder, and guiding them that 
+            way encourages player exploration and adds a sense of interactivity that makes the whole thing much more enjoyable.</p>
+
+        
+        <h6> Video Walkthrough</h6>
+
+        <div class="video-container">
+        <iframe width="560" height="315"
+         src="https://www.youtube.com/embed/gglejZX1g00"
+         title="YouTube video player"
+         frameborder="0"
+         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+         allowfullscreen>
+        </iframe>
+        </div> 
+
+       
+
+        <button type="button" onclick="location.href='index.html'" class="content-BackButton"><b>BACK TO RECENT PROJECTS</b></button>
+    
+
+    </div>   
+
+     
+
+    <script>
+        const banner = document.getElementById("banner");
+
+        window.addEventListener("scroll", function () {
+            if (window.scrollY > 50) {
+                banner.classList.add("hide");
+            } else {
+                banner.classList.remove("hide");
+            }
+        });
+    </script>
+
+    <script data-goatcounter="https://joshdavies.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+
+</body>
+</html>
