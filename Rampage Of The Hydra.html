@@ -234,6 +234,84 @@
             
         }
 
+        /* Stickers */
+        .sticker-layer {
+          position: absolute;
+          inset: 0;
+          pointer-events: none;
+          z-index: 10;
+          
+        }
+
+        .sticker {
+         --rot: 0deg;
+         --scale: 1.2;
+         --lift-y: 0px;
+         --flip-x: 1;
+         --flip-y: 1;
+         position: absolute;
+         top: var(--top, 10%);
+         left: var(--left, auto);
+         right: var(--right, auto);
+         width: 105px;
+         height: auto;
+         pointer-events: auto;
+         user-select: none;
+         cursor: pointer;
+         transform:
+         translate(var(--tx, 0px), calc(var(--ty, 0px) + var(--lift-y)))
+         rotate(var(--rot))
+         scale(calc(var(--scale) * var(--flip-x)), calc(var(--scale) * var(--flip-y)));
+         transform-origin: center;
+         transition:
+         transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1),
+         filter 0.25s ease;
+
+         filter:
+
+         drop-shadow(0 0 5px #000000)
+         drop-shadow(2px 5px 8px rgba(0, 0, 0, 0.35));
+         
+        }
+
+        .sticker:hover {
+         --scale: 1.5;
+         --rot: 0deg;
+         --lift-y: -3px;
+         z-index: 20;
+         filter:
+         drop-shadow(0 0 5px #ffffff)
+         drop-shadow(6px 14px 18px rgba(0, 0, 0, 0.45));
+        }
+
+        .sticker:active {
+         --scale: 1.2;
+         --lift-y: 1px;
+         transition-duration: 0.1s;
+        }
+
+        .sticker--solid {
+         border: 3.5px solid #ffffff;
+         filter: none;
+         box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.35);
+        }
+
+        .sticker--solid:hover {
+         filter: none;
+         box-shadow: 6px 14px 18px rgba(0, 0, 0, 0.45);
+        }
+
+        .sticker--solid:active {
+         filter: none;
+         box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        @media (max-width: 1180px) {
+        .sticker-layer {
+         display: none;
+        }
+        }
+
 
     </style>
 </head>
@@ -254,66 +332,354 @@
     </div>
         
     </div>
+     <div class="sticker-layer" aria-hidden="true">
+  
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 380px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 760px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 1140px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 1520px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 1900px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 2280px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 2660px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 3040px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 3420px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 3800px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 4180px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 4560px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 4940px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 5320px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 5700px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 6080px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 6460px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 6840px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 7220px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 7600px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 7980px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 8360px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 8740px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 9120px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 9500px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 9880px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 10260px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 10640px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 11020px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 11400px; --left: 7.5%; --rot: -7deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 11780px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 12160px; --left: 7.5%; --rot: 5deg; scale: 2">
 
+
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 380px; --right:7.5%; --rot: 9deg; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 760px; --right: 7.5%; --rot: -5deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 1140px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 1520px; --right:7.5%; --rot: 9deg; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 1900px; --right: 7.5%; --rot: -5deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 2280px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 2660px; --right:7.5%; --rot: 9deg; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 3040px; --right: 7.5%; --rot: -5deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 3420px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 3800px; --right:7.5%; --rot: 9deg; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 4180px; --right: 7.5%; --rot: -5deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 4560px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 4940px; --right:7.5%; --rot: 9deg; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 5320px; --right: 7.5%; --rot: -5deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 5700px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 6080px; --right:7.5%; --rot: 9deg; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 6460px; --right: 7.5%; --rot: -5deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 6840px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 7220px; --right:7.5%; --rot: 9deg; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 7600px; --right: 7.5%; --rot: -5deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 7980px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 8360px; --right:7.5%; --rot: 9deg; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 8740px; --right: 7.5%; --rot: -5deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 9120px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 9500px; --right:7.5%; --rot: 9deg; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 9880px; --right: 7.5%; --rot: -5deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 10260px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 10640px; --right:7.5%; --rot: 9deg; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 11020px; --right: 7.5%; --rot: -5deg; --flip-x: -1; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HadesSticker.png" alt="" class="sticker" style="--top: 11400px; --right: 7.5%; --rot: 7deg; scale: 2">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 11780px; --right:7.5%; --rot: 9deg; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 12160px; --right: 7.5%; --rot: -5deg; --flip-x: -1; scale: 2">
+
+</div>
     <div class= "center-box"> 
 
       <div class= "content-text"> 
         <h1>Rampage Of The Hydra</h1>
         <h2>Single Player, Narrative Driven Medieval Experience</h2>
-        <p>This was a piece of work done for my 'Narrative Design' module, the aim was to create a playable experience that tells a narrative through a combination of factors such as character dialogue and level design.
-           The experience was crafted using the 'Survival RPG Engine' created by Mongo Games in Unreal 5. </p>
 
-        <h3>The Narrative</h3>
+           <div class= "content-imagerow"> 
+        <img 
+        style="width: 30%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Rampage of the Hydra/Rampage of the Hydra - PlayerPOV.png" 
+        alt="Rampage of the Hydra - FirstNPC" width="300" height="200" >
+        <img 
+        style="width: 35%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;"  
+        src="Rampage of the Hydra/Rampage of the Hydra - TopDown.png" 
+        alt="Rampage of the Hydra - FirstNPC" width="300" height="200" >
+        </div>
+        <div class= "content-imagerow"> 
+        <img 
+        style="width: 35%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Rampage of the Hydra/Rampage of the Hydra - Village.png" 
+        alt="Rampage of the Hydra - FirstNPC" width="300" height="200" >
+        <img 
+        style="width: 30%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Rampage of the Hydra/Rampage of the Hydra - HydraCave.png" 
+        alt="Rampage of the Hydra - FirstNPC" width="300" height="200" >
+        </div>
+
+        <p>This was a piece of work done for my 'Narrative Design' module, with the aim of creating a playable vertical slice that tells a story through a combination of 
+            branching character dialogue, environmental storytelling, and level design. The experience was built using the 'Survival RPG Engine' created by Mongo Games in 
+            Unreal Engine 5 (UE5). </p>
+
+        <h4>Development Blog</h4>
+
+        <h4>Week 1 - Creating the first NPC</h4>
 
         <div class= "content-bigimage"> 
        <img 
-       style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
-       src="Rampage of the Hydra/Rampage of the Hydra - Twine.png" 
-       alt="Rampage of the Hydra Twine" width="630" height="300"> 
-       </div>
-       <p>The narrative itself sees the player play as a hero who has stumbled across a village that has just been attacked by a Hydra (shown through broken/pushed over buildings) 
-        they then need to gear up and make their way to the Hydra cave killing skeletons along the way.
-        Once they reach the cave they need to force the cave to collapse. Depending on how they achieve this decides which ending they get.</p>
-
-        <h4>The Environment</h4>
-
-        <div class= "content-imagerow"> 
-       <img 
-       style="width: 30%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-       src="Rampage of the Hydra/Rampage of the Hydra - PlayerPOV.png" 
-       alt="Rampage of the Hydra PlayerPOV" width="300" height="175">
-       <img 
-       style="width: 35%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
-       src="Rampage of the Hydra/Rampage of the Hydra - Village.png" 
-       alt="Rampage of the Hydra Village" width="300" height="175">
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - FirstNPC.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="400"> 
        </div>
 
-       <div class= "content-imagerow"> 
-       <img 
-       style="width: 35%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
-       src="Rampage of the Hydra/Rampage of the Hydra - HydraCave.png" 
-       alt="Rampage of the Hydra HydraCave" width="300" height="175">
-       <img 
-       style="width: 30%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-       src="Rampage of the Hydra/Rampage of the Hydra - HydraCave2.png" 
-       alt="Rampage of the Hydra HydraCave2" width="300" height="175">
-       </div>
-
-       <p>Above is a collection of screenshots from the level itself which is split up into three distinct sections, these are:</p>
-       <li>The Village - Where the majority of the dialogue of the game is, the player spends the most time here.</li>
-       <li>The Path - Most of the small enemy encounters are found in this section. Designed to act as a connecting zone between the two other zones. </li>
-       <li>The Hydra Cave - The final section of the game. Featuring a large cave with the final boss hiding within. The player can choose their ending in this area.</li>
+       <p>I started this project by opening the Unreal Survival RPG Engine and exploring its blueprints, files, and assets to get an understanding of its 
+        technical limitations and core systems. This included placing an NPC and a chest into a test level in order to prototype and playtest player-to-NPC 
+        interactions, such as dialogue triggers, as well as how the inventory system operates. </p>
+       
+       <h4>Week 2 - Starting the Village</h4>
 
        <div class= "content-bigimage"> 
        <img 
-       style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
-       src="Rampage of the Hydra/Rampage of the Hydra - TopDown.png" 
-       alt="Rampage of the Hydra TopDown" width="630" height="300"> 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - FirstVillageLayout.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="400"> 
        </div>
 
-       <p>A top down view of the entire level, the player progresses through the game left to right.</p>
+       <p>Once I had an understanding of the engine, I began building the first of the level's 3 main stages, The Village. This stage was created 
+        using both pre-made 3D assets for purely decorative environmental storytelling, as well as custom level geometry built from the engine's assets 
+        to create interactive structures.</p>
 
-       <h5>Walkthrough/Video Blog</h5>
+       <h4>Week 3 - Outer Walls and Colour</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - VillageV2.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="400"> 
+       </div>
+
+       <p>Once I had a rough idea of the level scale, I created an outer perimeter wall surrounding the buildings to establish clear level boundaries. 
+        My goal for the village was to use environmental storytelling to give the player the impression that it is strong and easily defensible. Doing this highlights 
+        the strength of the Hydra that attacked the village and visually communicates how much of a threat it poses. Additionally, I added foliage and dirt paths to act 
+        as leading lines and make the village feel more 'lived in'.</p>
+       
+       <h4>Week 4 - The Hydra Cave</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - TheCave.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="400"> 
+       </div>
+
+       <p>The player's primary objective is to prepare for the boss encounter against the Hydra within the village hub, before venturing to the Hydra's cave where it retreated 
+        after sustaining heavy damage in its assault. I wanted to ensure that the start and end of the level were mapped out during the pre-production stage so that the level 
+        flow and pacing could be built around those two key points of interest (POIs). </p>
+
+       <h4>Week 5 - The Mountain Range</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - MountainRange.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="400"> 
+       </div>
+
+       <p>To establish a natural barrier within the playable space, I sculpted a mountain range that surrounds the entire level. This not only makes the level boundaries 
+        and world limits clear without relying on invisible walls, but it also aids in environmental storytelling, highlighting the strength of the Hydra by situating the village 
+        in a naturally defensive geographical position.</p>
+
+       <h4>Week 6 - Finishing the Village</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - VillageFinalised.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="400"> 
+       </div>
+
+       <p>As the majority of the dialogue-driven narrative takes place within the village section of the map, I wanted to ensure that area was finalised before 
+        implementing the dialogue system. The final touches included adding more buildings to fill out the layout and give the village a denser, more lived-in feel. Alongside that, 
+        I tilted and displaced buildings to showcase the path the Hydra took entering and leaving the village, reinforcing the environmental storytelling. Lastly, I populated a
+         forest around the perimeter of the village to break up negative space within the mountainside.</p>
+
+       <h4>Week 7 - Planning the Narrative</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - Twine1.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="400"> 
+       </div>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - Twine2.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="400"> 
+       </div>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - Twine3.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="400"> 
+       </div>
+
+       <p>Within Twine, I created the branching dialogue options players can encounter across the game. I used Twine to prototype and
+         simulate the dialogue flow before implementing it in Unreal Engine. I wanted to ensure the dialogue was utilised to convey 
+         backstory and lore that weren't immediately obvious, for example, players can see that a Hydra attacked the village, while dialogue 
+         explains how it happened. Using Twine also let me plan conditional dialogue and narrative states so the right lines surface depending 
+         on the ending the player gets. </p>
+
+       <h4>Week 8 - Adding Villagers</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - Villagers.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="400"> 
+       </div>
+
+       <p>Now that the dialogue was ready, it was time to populate the scene with the NPCs that the player would be interacting with. 
+        These NPCs are placed across the village, and the player must speak with all of them as part of a quest objective to gather information 
+        regarding the Hydra attack. I also added additional AI villagers running around in random directions in a state of panic to reinforce the 
+        atmosphere and highlight how recent the Hydra attack was before the player arrived. </p>
+
+
+       <h4>Week 9 - The First Quest</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 500px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - FirstQuest 1.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="500"> 
+       </div>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 500px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - FirstQuest 2.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="500"> 
+       </div>
+
+       <p>My next step was to implement the opening quest given to the player at the start of the game, instructing them to speak to the 
+        'old man' NPC standing directly in their line of sight. I wanted to begin with an immediate quest objective to strengthen player 
+        signposting and ensure the player isn't wandering around the village without direction. This introductory quest directs the player 
+        to speak with both the Head Guard and the Potion Seller to acquire the supplies needed to fight the Hydra.</p>
+
+       <h4>Week 10 - Adding More Quests</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 500px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - DialogueDataTable.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="500"> 
+       </div>
+
+       <p>Utilising the engine's existing quest Data Table, I added the remaining quests and linked them to the corresponding branching 
+        dialogue previously mapped out in Twine. By ensuring the quests overlap with one another, quest progression flows smoothly and the 
+        player is consistently guided through the game, never left without a clear objective.</p>
+
+
+       <h4>Week 11 - Finishing the Path</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 500px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - ThePath.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="500"> 
+       </div>
+
+       <p>With the village and quest system finished, I wanted to complete the remaining 2 sections of the level before implementing 
+        the rest of the narrative. The path is designed as a safe-space section that lets players test their weapons and inventory 
+        items to familiarise themselves with the core combat mechanics before reaching the boss arena where the Hydra resides. Along 
+        the way, players face groups of skeletons in quick combat encounters. By adding a thick line of trees combined with the natural 
+        bend of the path, I broke up the player's sightlines so they can't see every threat in advance, adding a layer of tension and 
+        difficulty to the route. </p>
+
+       <h4>Week 12 - Starting the Boss Area</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 500px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - CaveDecor.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="500"> 
+       </div>
+
+       <p>The boss arena is the final part of the game, it is where the player comes face to face with the Hydra and must decide how to deal with it. 
+        As this is a key climactic encounter, I wanted to ensure the level design reflected its importance while playing. By placing the Hydra's cave
+         in the centre of the space as a clear focal point, it naturally draws the player's attention and sightline to it first. </p>
+
+       <h4>Week 13 - The Hydra and Cave Animations</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 500px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - BossAreaFinish.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="500"> 
+       </div>
+
+       <h4>Partial Cave Collapse</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 500px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - CaveBlock.gif" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="500"> 
+       </div>
+
+       <h4>Entire Cave Collapse</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 500px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - CaveCollapse.gif" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="500"> 
+       </div>
+
+       <p>My next task was to add the Hydra and build the boss encounter itself. To do this, I placed enemy spawners around the cave that 
+        continuously spawn skeletons until the cave collapses. There are two hit detection trigger points on the cave that respond to arrow 
+        projectiles. Both sit on rocks shaded slightly differently from the others, using visual signposting to hint at structural weakness. 
+        Shooting either trigger initiates one of two scripted collapse animations, the front trigger collapses only the entrance, keeping the 
+        Hydra alive, while the side trigger brings the entire cave down on top of the Hydra, creating branching outcomes for the fight. </p>
+
+       <h4>Week 14 - The Final NPC</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 500px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - FinalNPC1.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="500"> 
+       </div>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 500px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Rampage of the Hydra/Rampage of the Hydra - FinalNPC2.png" 
+       alt="Rampage of the Hydra - FirstNPC" width="630" height="500"> 
+       </div>
+
+       <p>After collapsing the cave, the player finds the NPC they spoke with just before the boss encounter waiting for them. As they approach, 
+        a transformation exposes that the NPC was Hades in disguise the whole time. Talking to him triggers branching dialogue showing that the 
+        player's meaningful choice in how they dealt with the Hydra determines the story ending. Choosing to spare the Hydra by simply trapping 
+        it inside the cave unlocks the 'good' ending, while collapsing the entire cave on top of it leads to the 'bad' ending, giving the game 
+        multiple endings. </p>
+
+
+       <h5>Walkthrough Video</h5>
 
        <div class="video-container">
         <iframe width="560" height="315"
