@@ -247,6 +247,84 @@
             line-height: 40px;
         }
 
+        /* Stickers */
+        .sticker-layer {
+          position: absolute;
+          inset: 0;
+          pointer-events: none;
+          z-index: 10;
+          
+        }
+
+        .sticker {
+         --rot: 0deg;
+         --scale: 1.2;
+         --lift-y: 0px;
+         --flip-x: 1;
+         --flip-y: 1;
+         position: absolute;
+         top: var(--top, 10%);
+         left: var(--left, auto);
+         right: var(--right, auto);
+         width: clamp(60px, 7.5vw, 105px);
+         height: auto;
+         pointer-events: auto;
+         user-select: none;
+         cursor: pointer;
+         transform:
+         translate(var(--tx, 0px), calc(var(--ty, 0px) + var(--lift-y)))
+         rotate(var(--rot))
+         scale(calc(var(--scale) * var(--flip-x)), calc(var(--scale) * var(--flip-y)));
+         transform-origin: center;
+         transition:
+         transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1),
+         filter 0.25s ease;
+
+         filter:
+
+         drop-shadow(0 0 5px #000000)
+         drop-shadow(2px 5px 8px rgba(0, 0, 0, 0.35));
+         
+        }
+
+        .sticker:hover {
+         --scale: 1.5;
+         --rot: 0deg;
+         --lift-y: -3px;
+         z-index: 20;
+         filter:
+         drop-shadow(0 0 5px #ffffff)
+         drop-shadow(6px 14px 18px rgba(0, 0, 0, 0.45));
+        }
+
+        .sticker:active {
+         --scale: 1.2;
+         --lift-y: 1px;
+         transition-duration: 0.1s;
+        }
+
+        .sticker--solid {
+         border: 3.5px solid #ffffff;
+         filter: none;
+         box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.35);
+        }
+
+        .sticker--solid:hover {
+         filter: none;
+         box-shadow: 6px 14px 18px rgba(0, 0, 0, 0.45);
+        }
+
+        .sticker--solid:active {
+         filter: none;
+         box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        @media (max-width: 1180px) {
+        .sticker-layer {
+         display: none;
+        }
+        }
+
 
     </style>
 </head>
@@ -265,6 +343,105 @@
     <a href="index.html" class="invisible-home-link" title="Go to Homepage"></a>
 
     </div>
+
+    </div>
+    <div class="sticker-layer" aria-hidden="true">
+  
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 380px; --left:7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 760px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 1140px; --left: 7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 1520px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 1900px; --left:7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 2280px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 2660px; --left: 7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 3040px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 3420px; --left:7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 3800px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 4180px; --left: 7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 4560px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 4940px; --left:7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 5320px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 5700px; --left: 7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 6080px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 6460px; --left:7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 6840px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 7220px; --left: 7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 7600px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 7980px; --left:7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 8360px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 8740px; --left: 7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 9120px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 9500px; --left:7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 9880px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 10260px; --left: 7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 10640px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 11020px; --left:7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 11400px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 11780px; --left: 7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 12160px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 12540px; --left:7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 12920px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 13300px; --left: 7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 13680px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 14060px; --left:7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 14440px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 14820px; --left: 7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 15200px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 15580px; --left:7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 15960px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 16340px; --left: 7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 16720px; --left: 7.5%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 17100px; --left:7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+
+
+  
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 380px; --right:8%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 760px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 1140px; --right: 8%; --rot: 0deg; scale: 2.5;">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 1520px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 1900px; --right:8%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 2280px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 2660px; --right: 8%; --rot: 0deg; scale: 2.5;">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 3040px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 3420px; --right:8%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 3800px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 4180px; --right: 8%; --rot: 0deg; scale: 2.5;">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 4560px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 4940px; --right:8%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 5320px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 5700px; --right: 8%; --rot: 0deg; scale: 2.5;">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 6080px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 6460px; --right:8%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 6840px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 7220px; --right: 8%; --rot: 0deg; scale: 2.5;">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 7600px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 7980px; --right:8%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 8360px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 8740px; --right: 8%; --rot: 0deg; scale: 2.5;">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 9120px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 9500px; --right:8%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 9880px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 10260px; --right: 8%; --rot: 0deg; scale: 2.5;">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 10640px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 11020px; --right:8%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 11400px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 11780px; --right: 8%; --rot: 0deg; scale: 2.5;">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 12160px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 12540px; --right:8%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 12920px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 13300px; --right: 8%; --rot: 0deg; scale: 2.5;">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 13680px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 14060px; --right:8%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 14440px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 14820px; --right: 8%; --rot: 0deg; scale: 2.5;">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 15200px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 15580px; --right:8%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 15960px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 16340px; --right: 8%; --rot: 0deg; scale: 2.5;">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.png" alt="" class="sticker" style="--top: 16720px; --right: 8%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 17100px; --right:8%; --rot: 0deg; scale: 2.5">
+
+    </div>
         
     </div>
 
@@ -273,103 +450,418 @@
       <div class= "content-text"> 
         <h1>Ernest and Agatha's</h1>
         <h2>Single Player, Escape Simulator Escape Room</h2>
-        <p>This is a level that I created within the game Escape Simulator during my third year at university as part of my 'Personal Portfolio' module. 
-            The aim of said module was to select an area of the games industry to develop your skills in and produce a piece of work for. </p>
-        <p>The level is Victorian themed with lots of dark red and brown colours present within the level. 
-            This lends itself to common colours found within the Victorian era aesthetic.</p>
-        
-        <h3>Room 1 - Games Room</h3>
-
-        <div class= "content-bigimage"> 
-        <img 
-        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;"  
-        src="Ernest and Agatha's/Ernest and Agatha's - GamesRoom.jpg" 
-        alt="Ernest and Agatha's GamesRoom " width="630" height="300"> 
-        </div>
-        <p>The Games Room is where the player starts the escape room. It has been designed to fit the Victorian theming with the inclusion of a large desk, styled sofas, a fireplace and
-            various Victorian paintings.</p>
-        
         <div class= "content-imagerow"> 
         <img 
-        style="width: 30%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-        src="Ernest and Agatha's/Ernest and Agatha's - Solitaire.jpg" 
-        alt="Ernest and Agatha's Solitaire" width="300" height="175" >
-        <img 
-        style="width: 35%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-        src="Ernest and Agatha's/Ernest and Agatha's - Aztec.jpg" 
-        alt="Ernest and Agatha's Aztec" width="300" height="175" >
-        </div>
-        
-        <div class= "content-imagerow"> 
-        <img 
-        style="width: 35%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-        src="Ernest and Agatha's/Ernest and Agatha's - Clock.jpg" 
-        alt="Ernest and Agatha's Clock" width="300" height="175" >
-        <img 
-        style="width: 30%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-        src="Ernest and Agatha's/Ernest and Agatha's - Bookshelf.jpg" 
-        alt="Ernest and Agatha's Bookshelf" width="300" height="175" >
-        </div>
-
-        <p> These are the main puzzles within the Games Room, they consist of:</p>
-        <li>Solitaire - Four missing cards are hidden around the room. They must be found and placed correctly onto the game of Solitaire.</li>
-        <li>Aztec Wall Art - There are four missing buttons around the room. By pressing one its corresponding colour starts spinning on the wall art.
-            The puzzle is completed when all four coloured elements are spinning.</li>
-        <li>Grandfather Clock - The Grandfather Clock needs to be reset by finding hints and numbers hidden around the room using the tags on the clock's weights.</li>
-        <li>Bookshelf - The books missing from the shelf have to be found around the room and placed in the correct spots by using hints also found around the room.</li>
-
-        <h4>Room 2 - Kitchen</h4>
-
-        <div class= "content-bigimage"> 
-        <img 
-        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-        src="Ernest and Agatha's/Ernest and Agatha's - Kitchen.jpg" 
-        alt="Ernest and Agatha's Kitchen" width="630" height="300"> 
-        </div>
-
-        <p>The Kitchen is the second room. In this room the goal is to set the table with missing food, drinks and cutlery. The player must use the kitchen itself to assemble the required
-            items.</p>
-
-        <div class= "content-imagerow"> 
-        <img 
-        style="width: 30%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
-        src="Ernest and Agatha's/Ernest and Agatha's - Cocktails.jpg" 
-        alt="Ernest and Agatha's Cocktails" width="300" height="175" >
-        <img 
-        style="width: 35%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-        src="Ernest and Agatha's/Ernest and Agatha's - MixingBowl.jpg" 
-        alt="Ernest and Agatha's Mixing Bowl" width="300" height="175" >
-        </div>
-        
-        <div class= "content-imagerow"> 
-        <img 
-        style="width: 35%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
-        src="Ernest and Agatha's/Ernest and Agatha's - Cookbooks.jpg" 
-        alt="Ernest and Agatha's Cookbooks" width="300" height="175" >
-        <img 
-        style="width: 30%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-        src="Ernest and Agatha's/Ernest and Agatha's - Table.jpg" 
-        alt="Ernest and Agatha's Table" width="300" height="175" >
-        </div>
-
-        <p>Key puzzles within the Kitchen include: </p>
-        <li>Cocktail mixing - Finding ingredients and recipes in order to create specific drinks for the table </li>
-        <li>Cooking Food - Using ingredients, the mixing bowl and the oven dishes are made for the table</li>
-        <li>Ordering Takeaway - By using the phone and finding the correct phone numbers, the player needs to order the correct food for the fussy dinner guests</li>
-        <li>Finding Correct Recipes - Within the list of cookbooks the correct recipe has to be found in order to make the correct food</li>
-
-        <h5>Top Down View</h5>
-
-        <div class= "content-bigimage"> 
-        <img 
-        style="width: 68%; height: auto; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;"
+        style="width: 30%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
         src="Ernest and Agatha's/Ernest and Agatha's - TopDown.jpg" 
-        alt="Ernest and Agatha's Top Down View" width="630" height="300"> 
+        alt="Ernest and Agatha's TopDown" width="300" height="200" >
+        <img 
+        style="width: 35%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;"  
+        src="Ernest and Agatha's/Ernest and Agatha's - GamesRoom.jpg" 
+        alt="Frostborne Boat" width="300" height="200" >
+        </div>
+        <div class= "content-imagerow"> 
+        <img 
+        style="width: 35%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Ernest and Agatha's/Ernest and Agatha's - Kitchen.jpg" 
+        alt="Athens Overview" width="300" height="200" >
+        <img 
+        style="width: 30%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Ernest and Agatha's/Ernest and Agatha's - TreasureRoom.png" 
+        alt="Athens TopDown" width="300" height="200" >
+        </div>
+        <p>I built this level in Escape Simulator during my third year at university for my Personal Portfolio module, which focused on picking a 
+            games industry discipline to develop and showcase through a finished piece. The room uses a Victorian theme built around deep reds and 
+            browns, leaning into a cohesive colour palette and environmental storytelling 
+            that ground the puzzle space in the era.</p>
+
+            <p>To try out this escape room for yourself on Steam please click <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3586827849" target="HERE">HERE</a></p>
+        
+        <h3>Development Blog</h3>
+
+        <h4>Week 1 - Planning the rooms </h4>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - DungeonScrawl.png" 
+       alt="Ernest and Agatha's - DungeonScrawl Map" width="630" height="400"> 
+       </div>
+
+       <p>I started by drafting both room layouts in Dungeon Scrawl. The aim was to balance spaciousness for hiding puzzles and props without letting the rooms 
+        feel barren or empty. Top down planning like this let me clearly visualise how to optimise spatial flow and room readability before building in the editor. </p>
+
+        <h4>Week 2 - Creating Room 1 </h4>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - InitialRoomFurnishing.jpg" 
+       alt="Ernest and Agatha's - Chess Puzzle" width="630" height="400"> 
+       </div>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - InitialRoomFurnishing2.jpg" 
+       alt="Ernest and Agatha's - Chess Puzzle" width="630" height="400"> 
+       </div>
+
+       <p>In the editor, I first blocked out the basic design for the first of the two rooms. After that, I dressed the space with furniture and rugs to sell the 
+        Victorian games room theme, including a grandfather clock, Aztec wall art, a fireplace, a sofa and coffee table, a bookshelf, and a large desk. Those props 
+        would either conceal puzzle items or host clues directly, while helping break up empty floor space so the room felt lived in. </p>
+
+       <h4>Week 3 - Furnishing Refinement </h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - RefinedRoomFurnishing2.jpg" 
+       alt="Ernest and Agatha's - Gramaphone" width="630" height="400"> 
+       </div>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - RefinedRoomFurnishing.jpg" 
+       alt="Ernest and Agatha's - Gramaphone" width="630" height="400"> 
+       </div>
+
+       <p>In week 3, I finished furnishing the room with plants and paintings. Locking down the furnishing before building the main puzzles let me integrate 
+        mechanics directly into the architecture, protecting spatial flow and avoiding constant layout reworks around puzzle props.</p>
+
+        <h4>Week 4 - Chess Puzzle and Gramaphone </h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - ChessPuzzle.jpg" 
+       alt="Ernest and Agatha's - Chess Puzzle" width="630" height="400"> 
+       </div>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - Gramaphone.jpg" 
+       alt="Ernest and Agatha's - Gramaphone" width="630" height="400"> 
+       </div>
+       
+
+       <p>In week 4, I built the first puzzle of the opening room around a chess board that requires specific moves to release four locks,
+         with a new lock opening every two moves. Each piece uses a trigger volume to verify placement, which stops players from brute forcing the
+          solution at random. Next, I planned smaller sub puzzles that reward discs for the gramophone, feeding audio clues for the chess sequence 
+          that gates the room's completion. Each sub puzzle would grant one disc, so players had to combine them to solve the main puzzle.</p>
+
+       <h4>Week 5 - Solitaire Puzzle </h4>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - Solitaire.jpg" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+       </div>
+
+       <div class= "content-imagerow"> 
+        <img 
+        style="width: 30%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Ernest and Agatha's/Ernest and Agatha's - SolitaireCard1.jpg" 
+        alt="Ernest and Agatha's TopDown" width="300" height="200" >
+        <img 
+        style="width: 35%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;"  
+        src="Ernest and Agatha's/Ernest and Agatha's - SolitaireCard2.jpg" 
+        alt="Frostborne Boat" width="300" height="200" >
+        </div>
+        <div class= "content-imagerow"> 
+        <img 
+        style="width: 35%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Ernest and Agatha's/Ernest and Agatha's - SolitaireCard3.jpg" 
+        alt="Athens Overview" width="300" height="200" >
+        <img 
+        style="width: 30%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Ernest and Agatha's/Ernest and Agatha's - SolitaireCard4.jpg" 
+        alt="Athens TopDown" width="300" height="200" >
+        </div>
+
+        <p>In week 5, I began building the first of the four sub puzzles: a solitaire layout set out on the coffee table with four missing cards hidden 
+            around the room. Once players find those cards, they slot them into place to complete the puzzle. Because all four cards are accessible right 
+            away without solving other puzzles first, this acts as an immediate spatial discovery hook and supports non linear pacing in the opening room.</p>
+
+       <h4>Week 6 - Clock Puzzle </h4>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - Clock.jpg" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+       </div>
+
+       <div class= "content-imagerow"> 
+        <img 
+        style="width: 30%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Ernest and Agatha's/Ernest and Agatha's - ClockHint1.jpg" 
+        alt="Ernest and Agatha's TopDown" width="300" height="200" >
+        <img 
+        style="width: 35%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;"  
+        src="Ernest and Agatha's/Ernest and Agatha's - ClockHint2.jpg" 
+        alt="Frostborne Boat" width="300" height="200" >
+        </div>
+        <div class= "content-imagerow"> 
+        <img 
+        style="width: 35%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Ernest and Agatha's/Ernest and Agatha's - ClockHint3.jpg" 
+        alt="Athens Overview" width="300" height="200" >
+        <img 
+        style="width: 30%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Ernest and Agatha's/Ernest and Agatha's - ClockHint4.jpg" 
+        alt="Athens TopDown" width="300" height="200" >
+        </div>
+
+       <p>In week 6, I turned the existing grandfather clock into a puzzle where both the clock face and the weights must be set correctly. 
+        A note hidden in the desk gives the target time, while tags on the weights hint at where each matching number is hidden, such as a leaf tag 
+        pointing to one of the plants. Because it splits across the face and weights, players can solve one part and return later rather than tackling
+         it in one sitting, which adds puzzle variety and encourages environmental clues across the room.</p>
+
+       <h4>Week 7 - Aztec Wall Puzzle </h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - Aztec.jpg" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+       </div>
+
+       <div class= "content-imagerow"> 
+        <img 
+        style="width: 30%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Ernest and Agatha's/Ernest and Agatha's - AztecButton1.jpg" 
+        alt="Ernest and Agatha's TopDown" width="300" height="200" >
+        <img 
+        style="width: 35%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;"  
+        src="Ernest and Agatha's/Ernest and Agatha's - AztecButton2.jpg" 
+        alt="Frostborne Boat" width="300" height="200" >
+        </div>
+        <div class= "content-imagerow"> 
+        <img 
+        style="width: 35%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Ernest and Agatha's/Ernest and Agatha's - AztecButton3.jpg" 
+        alt="Athens Overview" width="300" height="200" >
+        <img 
+        style="width: 30%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Ernest and Agatha's/Ernest and Agatha's - AztecButton4.jpg" 
+        alt="Athens TopDown" width="300" height="200" >
+        </div>
+
+        <p>In week 7, I moved on to the Aztec wall art puzzle, where players find four buttons hidden around the room. Pressing each button makes its 
+            matching colour spin on the wall art, and once all four are spinning, the puzzle solves. It is the simplest puzzle mechanically, so the real 
+            challenge is spatial exploration, hiding each button out of immediate sight to push players to inspect the full room while giving clear diegetic 
+            feedback as they progress.</p>
+
+       <h4>Week 8 - Bookshelf Puzzle </h4>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - Bookshelf.jpg" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+        </div>
+
+         <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - BookshelfHint.jpg" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+        </div>
+
+        <p>In week 8, I built the final sub puzzle in room 1: a bookshelf missing its books, which are hidden around the room. A word puzzle in the left 
+            desk drawer tells players where each book belongs, and slotting them all in finishes the puzzle. It acts as the hardest challenge in room 1 by 
+            combining spatial search with chaining clues together, asking players to both track down the books and decode the hints to place them.</p>
+
+       <h4>Week 9 - Planning the room </h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - DeskPuzzle.jpg" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+        </div>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - DeskPuzzleDominoes.jpg" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+        </div>
+
+       <p>To finish room 1, I added a mini puzzle to the desk that players would revisit between solving the other puzzles, acting as a hub for key components such
+         as bookshelf books, an Aztec puzzle button, and the exit key. Making the desk the spatial hub encourages natural looping, gives players a clear landmark, and 
+         gives them a fallback spot to regroup whenever they get stuck.</p>
+
+       <h4>Week 10 - Creating Room 2 </h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - Room2InitialFurnishing.jpg" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+        </div>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - Room2InitialFurnishing2.jpg" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+        </div>
+
+        <p>In week 10, I moved on from room 1 to room 2, which centred on setting the table and preparing food for a dinner party. It uses an open plan kitchen 
+            and dining layout with plenty of cupboards and drawers for hiding puzzle items. The spatial zoning created clear affordances and signposting, 
+            helping players separate kitchen utensils from dining props and items that felt out of place in a kitchen.</p>
+
+        <h4>Week 11 - Furniture Refinement </h4>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - Room2RefinedFurnishing.jpg" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+        </div>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - Room2RefinedFurnishing2.jpg" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+        </div>
+
+        <p>In week 11, I moved on to decorating the space and fleshing out the details. I added plates and table decorations, then filled the cupboards and 
+            countertops with props so the kitchen felt lived in. Those choices built subtle characterisation and environmental storytelling, suggesting a neat, 
+            organised owner while keeping the room from feeling abandoned or barren.</p>
+
+        <h4>Week 12 - Cake Tower Puzzle </h4>
+
+         <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - CakeTower.jpg" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+        </div>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - FrenchCookbook.jpg" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+        </div>
+
+        <p>In week 12, I added the first sub puzzle in the kitchen: a chocolate cake tower. A French flag acts as a signpost pointing players toward a 
+            French cookbook added later, with a note on the back giving the three number combination. I also placed a chopping board with an animated knife for 
+            prepping ingredients, adding interactivity so players had to both locate and prepare items rather than just collect them.</p>
+
+
+        <h4>Week 13 - Cocktail Puzzle </h4>
+
+         <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - Cocktails.jpg" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+        </div>
+
+        <div class= "content-imagerow"> 
+        <img 
+        style="width: 34%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Ernest and Agatha's/Ernest and Agatha's - Coconut1.jpg" 
+        alt="Ernest and Agatha's TopDown" width="300" height="200" >
+        <img 
+        style="width: 34%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;"  
+        src="Ernest and Agatha's/Ernest and Agatha's - Coconut2.jpg" 
+        alt="Frostborne Boat" width="300" height="200" >
         </div>
         
-        <p>This is a top down view of the level within the editor which showcases both playable rooms as well as the final 'treasure room'. The player plays the level from left to right.</p>
+        <p>In week 13, I built the cocktail puzzle, where players track down ingredients and chop them to mix a drink. It feeds into the room's main objective, since 
+            each kitchen puzzle builds toward finishing the dinner table, which rewards the exit key and drives progression gating for the room.</p>
 
-        <h6>Walkthrough</h6>
+        <h4>Week 14 - Cooking Puzzle </h4>
+
+        <div class= "content-bigimage"> 
+        <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - Cookbooks.jpg" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+        </div>
+
+        <div class= "content-imagerow"> 
+        <img 
+        style="width: 34%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Ernest and Agatha's/Ernest and Agatha's - MixingBowl.jpg" 
+        alt="Ernest and Agatha's TopDown" width="300" height="200" >
+        <img 
+        style="width: 34%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;"  
+        src="Ernest and Agatha's/Ernest and Agatha's - FryingPan.jpg" 
+        alt="Frostborne Boat" width="300" height="200" >
+        </div>
+
+        <p>In week 14, I built the cooking puzzles, using the gramophone and audio cueing to point players toward the cookbooks on the cabinet. Combining ingredients 
+            in the mixing bowl and frying pan on the stove lets players make fish pie and pancakes to serve four guests at the table. Scattering the ingredients around 
+            the room turns preparation into a scavenger loop that supports multi step crafting.</p>
+
+        <h4>Week 15 - Victorian Plate Puzzle </h4>
+
+        <div class= "content-bigimage"> 
+        <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - Wall Plates.jpg" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+        </div>
+
+        <div class= "content-imagerow"> 
+        <img 
+        style="width: 34%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        src="Ernest and Agatha's/Ernest and Agatha's - Wall Plates Hint.jpg" 
+        alt="Ernest and Agatha's TopDown" width="300" height="200" >
+        <img 
+        style="width: 34%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;"  
+        src="Ernest and Agatha's/Ernest and Agatha's - Phone Numbers.jpg" 
+        alt="Frostborne Boat" width="300" height="200" >
+        </div>
+
+        <p>In week 15, I added the final puzzle for the room, which took advantage of the Victorian decorative plates to match the overall aesthetic. 
+            Pressing the plates in the right order rewards a sound disc, giving players another way to uncover discs. I also added a telephone that 
+            requires dialling specific numbers, such as calling the Chinese and the locksmith, to progress. This section earned strong playtest feedback 
+            thanks to its interactive props.</p>
+
+         <div class= "content-bigimage"> 
+        <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - TreasureRoom.jpg" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+        </div>
+
+        <p>I also built a short treasure room for players to unlock once they finished room 2, acting as a purely cosmetic reward that creates a clear sense of completion.
+        </p>
+
+        <h4>Week 16 - Feedback </h4>
+
+        <div class= "content-bigimage"> 
+        <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - Feedback1.png" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+        </div>
+
+        <div class= "content-bigimage"> 
+        <img 
+       style="width: 68%; height: auto; max-height: 500px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Ernest and Agatha's/Ernest and Agatha's - Feedback2.png" 
+       alt="Ernest and Agatha's - Solitaire" width="630" height="400"> 
+        </div>
+
+        <p>Before handing in this project, I was fortunate enough to receive feedback from one of the developers from Pine Studios, 
+            the creators of Escape Simulator. Whose Discord I have blurred for privacy reasons. Thanks to their extensive knowledge 
+            of the editor, they were able to provide in depth feedback that would allow me to make last minute changes before submission. 
+            This feedback raised some excellent points regarding some of the puzzles, and it is advice that I will be taking into my future 
+            projects.</p>
+
+        <h6>Video Walkthrough</h6>
 
         <div class="video-container">
         <iframe width="560" height="315"
@@ -380,9 +872,6 @@
          allowfullscreen>
         </iframe>
         </div>  
-        
-        <p>For the development blog of this project please click <a href="https://www.behance.net/gallery/235415861/CT6122_PersonalPortfolio_Josh_Davies" target="HERE">HERE</a></p>
-        <p>To try out this escape room for yourself on Steam please click <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3586827849" target="HERE">HERE</a></p>
 
         <button type="button" onclick="location.href='index.html'" class="content-BackButton"><b>BACK TO RECENT PROJECTS</b></button>
 
