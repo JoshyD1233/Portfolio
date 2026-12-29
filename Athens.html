@@ -9,7 +9,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@200;300;400;600;700;900&display=swap" rel="stylesheet">
 
     /* Website Tab Text */
-    <title>Josh Davies // Portfolio // Polaris-13</title>
+    <title>Josh Davies // Portfolio // Athens</title>
 
     <style>
         body {
@@ -115,6 +115,7 @@
          .content-text h3 {
             margin: 0%;
             margin-top: 5%;
+            margin-bottom: -5%;
             color: white;
             font-size: 40px;
             padding-left: 155px;
@@ -123,12 +124,13 @@
         }
 
         .content-text h4 {
-            font-size: 40px;
-            text-align: center; 
-            color: white;
-            padding-right: px;
-            margin-bottom: 0%;
+            margin: 0%;
             margin-top: 5%;
+            color: white;
+            font-size: 35px;
+            padding-left: 155px;
+            padding-right: 200px;
+            align-items: left;
         }
 
         .content-text h5 {
@@ -246,6 +248,83 @@
             
         }
 
+        /* Stickers */
+        .sticker-layer {
+          position: absolute;
+          inset: 0;
+          pointer-events: none;
+          z-index: 10;
+        }
+
+        .sticker {
+         --rot: 0deg;
+         --scale: 1.2;
+         --lift-y: 0px;
+         --flip-x: 1;
+         --flip-y: 1;
+         position: absolute;
+         top: var(--top, 10%);
+         left: var(--left, auto);
+         right: var(--right, auto);
+         width: 105px;
+         height: auto;
+         pointer-events: auto;
+         user-select: none;
+         cursor: pointer;
+         transform:
+         translate(var(--tx, 0px), calc(var(--ty, 0px) + var(--lift-y)))
+         rotate(var(--rot))
+         scale(calc(var(--scale) * var(--flip-x)), calc(var(--scale) * var(--flip-y)));
+         transform-origin: center;
+         transition:
+         transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1),
+         filter 0.25s ease;
+
+         filter:
+
+         drop-shadow(0 0 5px #000000)
+         drop-shadow(2px 5px 8px rgba(0, 0, 0, 0.35));
+         
+        }
+
+        .sticker:hover {
+         --scale: 1.5;
+         --rot: 0deg;
+         --lift-y: -3px;
+         z-index: 20;
+         filter:
+         drop-shadow(0 0 5px #ffffff)
+         drop-shadow(6px 14px 18px rgba(0, 0, 0, 0.45));
+        }
+
+        .sticker:active {
+         --scale: 1.2;
+         --lift-y: 1px;
+         transition-duration: 0.1s;
+        }
+
+        .sticker--solid {
+         border: 3.5px solid #ffffff;
+         filter: none;
+         box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.35);
+        }
+
+        .sticker--solid:hover {
+         filter: none;
+         box-shadow: 6px 14px 18px rgba(0, 0, 0, 0.45);
+        }
+
+        .sticker--solid:active {
+         filter: none;
+         box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        @media (max-width: 1180px) {
+        .sticker-layer {
+         display: none;
+        }
+        }
+
         .bannerbuttons {
           display: flex;
           justify-content: center; 
@@ -275,44 +354,299 @@
         
     </div>
 
+     <div class="sticker-layer" aria-hidden="true">
+  
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 380px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 760px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Athens/Athens - MarketSticker.png" alt="" class="sticker" style="--top: 1140px; --left: 7.5%; --rot: -7deg; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 1520px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 1900px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Athens/Athens - MarketSticker.png" alt="" class="sticker" style="--top: 2280px; --left: 7.5%; --rot: -7deg; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 2660px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 3040px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Athens/Athens - MarketSticker.png" alt="" class="sticker" style="--top: 3420px; --left: 7.5%; --rot: -7deg; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 3800px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 4180px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Athens/Athens - MarketSticker.png" alt="" class="sticker" style="--top: 4560px; --left: 7.5%; --rot: -7deg; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 4940px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 5320px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Athens/Athens - MarketSticker.png" alt="" class="sticker" style="--top: 5700px; --left: 7.5%; --rot: -7deg; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 6080px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 6460px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Athens/Athens - MarketSticker.png" alt="" class="sticker" style="--top: 6840px; --left: 7.5%; --rot: -7deg; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 7220px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 7600px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Athens/Athens - MarketSticker.png" alt="" class="sticker" style="--top: 7980px; --left: 7.5%; --rot: -7deg; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 8360px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 8740px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Athens/Athens - MarketSticker.png" alt="" class="sticker" style="--top: 9120px; --left: 7.5%; --rot: -7deg; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 9500px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 9880px; --left: 7.5%; --rot: 5deg; scale: 2">
+
+
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 380px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 760px; --right: 7.5%; --rot: -5deg; --flip-x: -1;  scale: 2">
+<img src="Athens/Athens - MarketSticker.png" alt="" class="sticker" style="--top: 1140px; --right: 7.5%; --rot: 7deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 380px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 760px; --right: 7.5%; --rot: -5deg; --flip-x: -1;  scale: 2">
+<img src="Athens/Athens - MarketSticker.png" alt="" class="sticker" style="--top: 1140px; --right: 7.5%; --rot: 7deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 1520px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 1900px; --right: 7.5%; --rot: -5deg; --flip-x: -1;  scale: 2">
+<img src="Athens/Athens - MarketSticker.png" alt="" class="sticker" style="--top: 2280px; --right: 7.5%; --rot: 7deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 2660px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 3040px; --right: 7.5%; --rot: -5deg; --flip-x: -1;  scale: 2">
+<img src="Athens/Athens - MarketSticker.png" alt="" class="sticker" style="--top: 3420px; --right: 7.5%; --rot: 7deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 3800px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 4180px; --right: 7.5%; --rot: -5deg; --flip-x: -1;  scale: 2">
+<img src="Athens/Athens - MarketSticker.png" alt="" class="sticker" style="--top: 4560px; --right: 7.5%; --rot: 7deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 4940px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 5320px; --right: 7.5%; --rot: -5deg; --flip-x: -1;  scale: 2">
+<img src="Athens/Athens - MarketSticker.png" alt="" class="sticker" style="--top: 5700px; --right: 7.5%; --rot: 7deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 6080px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 6460px; --right: 7.5%; --rot: -5deg; --flip-x: -1;  scale: 2">
+<img src="Athens/Athens - MarketSticker.png" alt="" class="sticker" style="--top: 6840px; --right: 7.5%; --rot: 7deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 7220px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 7600px; --right: 7.5%; --rot: -5deg; --flip-x: -1;  scale: 2">
+<img src="Athens/Athens - MarketSticker.png" alt="" class="sticker" style="--top: 7980px; --right: 7.5%; --rot: 7deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 8360px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 8740px; --right: 7.5%; --rot: -5deg; --flip-x: -1;  scale: 2">
+<img src="Athens/Athens - MarketSticker.png" alt="" class="sticker" style="--top: 9120px; --right: 7.5%; --rot: 7deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 9500px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 9880px; --right: 7.5%; --rot: -5deg; --flip-x: -1;  scale: 2">
+
+    </div>
+
     <div class= "center-box"> 
 
       <div class= "content-text"> 
         <h1>Athens</h1>
         <h2>Single Player, Greek Shooter Whitebox</h2>
-        <p>This was a university assignment that I completed as part of my 'Level Design'
-             module during year 2. The assignment had us create a white box level for a Capture Point game that would be played through the 'Lyra'
-              addon for Unreal Engine 5.</p>
-
-        <h3>The Map</h3>
-
         <div class= "content-imagerow"> 
         <img 
-        style="width: 30%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        style="width: 30%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
         src="Athens/Athens - CapturePoint.png" 
-        alt="Athens CapturePoint" width="300" height="175" >
+        alt="Athens CapturePoint" width="300" height="200" >
         <img 
-        style="width: 35%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"  
+        style="width: 35%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;"  
         src="Athens/Athens - MarketStalls.png" 
-        alt="Athens MarketStalls" width="300" height="175" >
+        alt="Athens MarketStalls" width="300" height="200" >
         </div>
 
         <div class= "content-imagerow"> 
         <img 
-        style="width: 35%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        style="width: 35%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
         src="Athens/Athens - Overview.png" 
-        alt="Athens Overview" width="300" height="175" >
+        alt="Athens Overview" width="300" height="200" >
         <img 
-        style="width: 30%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+        style="width: 30%; height: auto; min-height: 200px; max-height: 200px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
         src="Athens/Athens - Top Down.png" 
-        alt="Athens TopDown" width="300" height="175" >
+        alt="Athens TopDown" width="300" height="200" >
         </div>
+        <p>This was a year 2 university assignment for my Level Design module, where we built a white box level for a capture point shooter using the Lyra 
+            framework in Unreal Engine 5. I based the layout on ancient Athens, taking heavy cues from landmarks like the Parthenon. Each large white 
+            building holds a capture point that teams fight over for score, with weapons spread across the map and a grenade launcher acting as a risk 
+            reward power position atop the central structure to anchor sightlines.</p>
 
-        <p>I chose to base my design off the city of Athens in Greece with heavy inspiration taken from the ancient city structures such as the Parthenon.
-             Each of the large white buildings houses a capture point that both teams battle to control in order to gain points, weapons are scattered 
-             around the map with a powerful grenade launcher being found at the top of the central building. </p>
+        <h3>Development Blog</h3>
+        <h4>Week 1 - Node Map</h4>
 
-        <h4>Walkthrough/Blog</h4>
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Athens/Athens - NodeMap.jpg" 
+       alt="Athens - NodeMap" width="630" height="400"> 
+       </div>
+       
+       <p>First, I sketched a node map to get the concept on paper: a symmetrical defence map giving attackers multiple flanking 
+        routes from their spawns toward the assault points. That layout shapes combat flow, while a raised objective grants defenders 
+        an elevation advantage and early sightlines on incoming pushes.</p>
+
+        <h4>Week 2 - Dungeon Scrawl Map</h4>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Athens/Athens - DungeonScrawlMap.jpg" 
+       alt="Athens - DungeonScrawlMap" width="630" height="400"> 
+       </div>
+
+       <p>I then built a more detailed map in Dungeon Scrawl. Taking peer review feedback from the module, I straightened the central 
+        routes to tune lane pacing and create a sharper risk reward choice, since those lanes no longer offer cover.</p>
+
+        <h4>Week 3 - Unreal Engine</h4>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Athens/Athens - UnrealBlockout1.jpg" 
+       alt="Athens - UnrealBlockout1" width="630" height="400"> 
+       </div>
+
+       <p>Next, I brought the layout into Unreal Engine for an early blockout: four team spawn points in the corners (two per team), 
+        the Parthenon as a central focal point, capture points flanking either side, and connecting traversal routes. Colour coding the 
+        paths in yellow made the layout hierarchy clear from the start</p>
+
+        <h4>Week 4 - Scaling</h4>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Athens/Athens - UnrealBlockout2.jpg" 
+       alt="Athens - UnrealBlockout2" width="630" height="400"> 
+       </div>
+
+       <p>I then checked character proportions by dropping a character into the map, which showed the space was too tight. I broke down the layout, 
+        scaled every piece up, and repositioned the spawns, capture point, and Parthenon before adding the walls and a few roofs.</p>
+
+        <h4>Week 5 - Level Perimeter and Items </h4>
+
+        <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Athens/Athens - UnrealBlockout3.jpg" 
+       alt="Athens - UnrealBlockout3" width="630" height="400"> 
+       </div>
+
+       <p>I then added exterior walls for perimeter containment, followed by weapon pickups at the spawns, capture points, and atop the Parthenon. Shotguns 
+        sit in the spawns to suit the tight corridors, rifles anchor both capture points for the open spaces around the Parthenon, and a netgun on the roof 
+        supports area denial.</p>
+
+        <h4>Week 6 - Capture Points and Portals </h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Athens/Athens - UnrealBlockout4.jpg" 
+       alt="Athens - UnrealBlockout4" width="630" height="400"> 
+       </div>
+
+       <p>Next, I placed capture points in two corners of the map and atop the Parthenon, balancing objective spacing across the arena. I also added four one way 
+        portals per spawn so players can only exit through them, providing spawn protection and exit unpredictability that discourages camping since opponents cannot 
+        see inside or tell which route a player will take.</p>
+
+        <h4>Week 7 - Roofs and Boundaries</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Athens/Athens - UnrealBlockout5.jpg" 
+       alt="Athens - UnrealBlockout5" width="630" height="400"> 
+       </div>
+
+       <p>Following on from that, I added roofs to the walls and buildings framing the streets. The goal was exploit prevention after the first playtest revealed players 
+        climbing onto roofs, combining boundary enforcement with roofs and invisible barriers as part of ongoing playtest iteration.</p>
+
+        <h4>Week 8 - Playtest 1 Changes </h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Athens/Athens - UnrealBlockout6.jpg" 
+       alt="Athens - UnrealBlockout6" width="630" height="400"> 
+       </div>
+
+       <p>I followed up by building the structures for the two assault points and moving the A and C capture points inside them, addressing objective readability after the 
+        first playtest showed players struggled to spot them. I also scaled up each spawn point and the main Parthenon building for broader scale tuning and a more imposing arena.</p>
+
+        <h4>Week 9 - Geometric Block Walls</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Athens/Athens - UnrealBlockout7.jpg" 
+       alt="Athens - UnrealBlockout7" width="630" height="400"> 
+       </div>
+
+       <p>My next step was replacing the walls with geometric brush blocks for cleaner architectural design, reflecting a shift toward surface detailing with indented doors and windows. 
+        I also added four market stalls in the main square to provide mid fight cover during central skirmishes.</p>
+
+        <h4>Week 10 - Pathway and Cover Changes </h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Athens/Athens - UnrealBlockout8.jpg" 
+       alt="Athens - UnrealBlockout8" width="630" height="400"> 
+       </div>
+
+       <p>Before the second playtest, I added extra tactical cover to the centre of the map by placing more market stalls and reshaping the paths into a square around them. 
+        That route reshaping was my final pre playtest change before the final session.</p>
+
+        <h4>Week 11- Second Playtest Changes</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Athens/Athens - UnrealBlockout9.jpg" 
+       alt="Athens - UnrealBlockout9" width="630" height="400"> 
+       </div>
+
+       <p>Following the second playtest, much of the feedback focused on the empty corners around the centre of the map and adding structures there. In response, 
+        I built four sniper and vantage towers covering the middle and long corridors, adding verticality and sightline control through feedback driven iteration.</p>
+
+        <h4>Week 12 - Landscaping</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Athens/Athens - UnrealBlockout10.jpg" 
+       alt="Athens - UnrealBlockout10" width="630" height="400"> 
+       </div>
+
+       <p>Next, I added surrounding terrain so players had something beyond the void to look at. It was purely removing negative space, aimed mostly at players on 
+        raised sections of the map who could see over the walls and benefit from cleaner horizon framing.</p>
+
+        <h4>Week 13 - Balancing and Bugfixing #1</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Athens/Athens - UnrealBlockout11.png" 
+       alt="Athens - UnrealBlockout11" width="630" height="400"> 
+       </div>
+
+       <p>I then added invisible walls to fix a second playtest issue where players could dash onto the roofs. Using collision filtering for movement containment, 
+        the barriers blocked players while letting bullets pass through so sniper towers kept clean firing lanes, and I swapped the central net gun for a grenade 
+        launcher to raise the risk reward stakes.</p>
+
+        <h4>Week 14 - Balancing and Bugfixing #2</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Athens/Athens - UnrealBlockout12.jpg" 
+       alt="Athens - UnrealBlockout12" width="630" height="400"> 
+       </div>
+
+       <p>I then added a few more invisible walls to patch earlier gaps, completing boundary enforcement so players cannot leave the map or climb restricted props. 
+        I also repositioned and added weapon spawners so shotguns sit at the market stalls, tightening pickup pacing to pull more close quarters engagement into the centre.</p>
+
+        <h4>Week 15 - Detailing</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Athens/Athens - UnrealBlockout13.png" 
+       alt="Athens - UnrealBlockout13" width="630" height="400"> 
+       </div>
+
+       <p>I then added graffiti to give the level more life, using environmental storytelling alongside signposting. Each capture point has labels, portals sit beneath directional 
+        cues for the nearest objective, 'Mind your head' highlights the threat in the middle corridor, and 'Take your shot' in the sniper towers nudges players to use their elevation</p>
+
+        <h4>Week 16 - Final Changes</h4>
+
+       <div class= "content-bigimage"> 
+       <img 
+       style="width: 68%; height: auto; max-height: 400px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Athens/Athens - UnrealBlockout14.png" 
+       alt="Athens - UnrealBlockout14" width="630" height="400"> 
+       </div>
+
+       <p>My final change was shifting from free for all spawns to dedicated spawn allocation, giving each team two spawn points on their side of the map. That territory control backs 
+        skill over luck, pairing an easier capture with a deeper objective opponents can defend more easily, and removes randomness for match fairness following feedback from a playtester 
+        outside lectures.</p>
+
+        <h4>Walkthrough Video</h4>
 
         <div class="video-container">
         <iframe width="560" height="315"
@@ -323,11 +657,6 @@
          allowfullscreen>
         </iframe>
         </div>
-
-        <p>For the development blog of this project please click <a href="https://www.behance.net/gallery/213385961/Level-Design-Athens-(Whitebox)" target="HERE">HERE</a></p>
-
-        
-
 
     <button type="button" onclick="location.href='index.html'" class="content-BackButton"><b>BACK TO RECENT PROJECTS</b></button>
      
