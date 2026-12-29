@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html>
+ 
 <head>
 
     /* Titillium Font */
@@ -12,6 +13,11 @@
     <title>Josh Davies // Portfolio</title>
 
     <style>
+      
+        html {
+        scroll-behavior: smooth;
+        }
+
         body {
             background-color: #071136; 
             background-size: auto; 
@@ -126,6 +132,13 @@
             padding-right: 130px;
         }
 
+        .content-text h4 {
+         font-size: 50px;
+         text-align: center; 
+         color: white;
+         margin: 15px;
+}
+
         .content-text p {
             align-items: left;
             margin: 1%;
@@ -134,6 +147,7 @@
             padding-right: 130px;
             min-width: 300px;
         }
+
 
         .content-ViewProject {
             display: block; 
@@ -186,8 +200,187 @@
             
         }
 
+        /* Stickers */
+        .sticker-layer {
+          position: absolute;
+          inset: 0;
+          pointer-events: none;
+          z-index: 10;
+        }
+
+        .sticker {
+         --rot: 0deg;
+         --scale: 1.2;
+         --lift-y: 0px;
+         --flip-x: 1;
+         --flip-y: 1;
+         position: absolute;
+         top: var(--top, 10%);
+         left: var(--left, auto);
+         right: var(--right, auto);
+         width: 105px;
+         height: auto;
+         pointer-events: auto;
+         user-select: none;
+         cursor: pointer;
+         transform:
+         translate(var(--tx, 0px), calc(var(--ty, 0px) + var(--lift-y)))
+         rotate(var(--rot))
+         scale(calc(var(--scale) * var(--flip-x)), calc(var(--scale) * var(--flip-y)));
+         transform-origin: center;
+         transition:
+         transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1),
+         filter 0.25s ease;
+
+         filter:
+
+         drop-shadow(0 0 5px #000000)
+         drop-shadow(2px 5px 8px rgba(0, 0, 0, 0.35));
+         
+        }
+
+        .sticker:hover {
+         --scale: 1.5;
+         --rot: 0deg;
+         --lift-y: -3px;
+         z-index: 20;
+         filter:
+         drop-shadow(0 0 5px #ffffff)
+         drop-shadow(6px 14px 18px rgba(0, 0, 0, 0.45));
+        }
+
+        .sticker:active {
+         --scale: 1.2;
+         --lift-y: 1px;
+         transition-duration: 0.1s;
+        }
+
+        .sticker--solid {
+         border: 3.5px solid #ffffff;
+         filter: none;
+         box-shadow: 2px 5px 10px rgba(0, 0, 0, 0.35);
+        }
+
+        .sticker--solid:hover {
+         filter: none;
+         box-shadow: 6px 14px 18px rgba(0, 0, 0, 0.45);
+        }
+
+        .sticker--solid:active {
+         filter: none;
+         box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.3);
+        }
+
+        @media (max-width: 1180px) {
+        .sticker-layer {
+         display: none;
+        }
+        }
+
+        
+    .contact-section {
+      background-color: #071136; 
+      color: #e8e6e3;
+      padding: 48px 20px;
+      max-width: 62%;
+      margin: 40px auto;
+      display: flex;
+      
+    }
+
+    .contact-container {
+      width: 100%;
+      min-height: auto;
+      text-align: left;
+    }
+
+    .contact-container h2{
+      margin: 0%;
+      color: #8B7740;
+      font-size: 30px;
+      letter-spacing: 4px;
+      padding-left: 155px;
+      padding-right: 200px;
+      align-items: left;
+    }
+
+    .contact-container p {
+     width:90%;
+     max-width: 90%;
+     margin-left: 0;
+     margin-right: 0;
+     align-items: left;
+    }
 
 
+    /* Form Layout */
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    /* Base Input & Textarea Styles */
+    .form-input,
+    .form-textarea {
+      width: 100%;
+      box-sizing: border-box;
+      border: 1px solid #8B7740;
+      border-radius: 0; /* Sharp corners */
+      padding: 14px 16px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 0.9rem;
+      color: #ffffff;
+      outline: none;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .form-input {
+      background-color: #1d356d;
+    }
+
+    .form-textarea {
+      background-color: #1d356d;
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    .form-input::placeholder,
+    .form-textarea::placeholder {
+      color: #a8a6a3;
+      opacity: 1;
+    }
+
+    /* Focus State */
+    .form-input:focus,
+    .form-textarea:focus {
+      border-color: #b47850;
+    }
+
+    /* Full-width Submit Button */
+    .submit-btn {
+      width: 100%;
+      background-color: #8B7740; 
+      color: white;
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      border: none;
+      border-radius: 0;
+      padding: 12px;
+      margin-top: 8px;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+    }
+
+    .submit-btn:hover {
+      background-color: #ac934e;
+    }
+
+    .submit-btn:active {
+      background-color: #8B7740;
+    }
 
     </style>
 </head>
@@ -208,6 +401,42 @@
     </div>
     </div>
 
+    <div class="sticker-layer" aria-hidden="true">
+  
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 470px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 850px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 1250px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 1630px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 2000px; --left:7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 2400px; --left: 7.5%; --rot: 0deg; --flip-x: -1; scale: 2.5">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 2715px; --left:7.5%; --rot: -9deg; --flip-x: -1; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 3105px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 3500px; --left:7.5%; --rot: 30deg; --flip-x: -1; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 3870px; --left: 7.5%; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 4230px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 4610px; --left: 7.5%; --rot: 5deg; scale: 2">
+<img src="Treasure Isles/Treasure Islands - ParrotSticker.png" alt="" class="sticker" style="--top: 4975px; --left:7%; --rot: -9deg; --flip-x: -1; scale: 2">
+<img src="Treasure Isles/Treasure Islands - PirateSticker.png" alt="" class="sticker" style="--top: 5355px; --left: 7.5%; --rot: 5deg; scale: 2.5">
+
+
+  
+<img src="Polaris - 13/Polaris 13 - Goober.png" alt="" class="sticker" style="--top: 470px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Polaris - 13/Polaris 13 - ASTRAlogo.png" alt="" class="sticker" style="--top: 850px; --right: 7.5%; --rot: 5deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - BloodyBootsSticker.png" alt="" class="sticker" style="--top: 1250px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Murder on Track/Murder Mystery - TicketSticker.png" alt="" class="sticker" style="--top: 1630px; --right: 7.5%; --rot: 25deg; scale: 2">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Ernest.png" alt="" class="sticker" style="--top: 2000px; --right:8%; --rot: 0deg; scale: 2.5">
+<img src="Ernest and Agatha's/Ernest and Agatha's - Agatha.png" alt="" class="sticker" style="--top: 2400px; --right: 8%; --rot: 0deg; scale: 2.5;">
+<img src="Rampage of the Hydra/Rampage of the Hydra - HydraSticker.png" alt="" class="sticker" style="--top: 2715px; --right:7.5%; --rot: 9deg; scale: 1.8">
+<img src="Rampage of the Hydra/Rampage of the Hydra - WarriorSticker.png" alt="" class="sticker" style="--top: 3105px; --right: 7.5%; --rot: -5deg; --flip-x: -1; scale: 2">
+<img src="Frostborne/Frostborne - Axe.png" alt="" class="sticker" style="--top: 3500px; --right:7.5%; --rot: -30deg; scale: 2">
+<img src="Frostborne/Frostborne - Helmet.png" alt="" class="sticker" style="--top: 3870px; --right: 7.5%; scale: 2">
+<img src="Athens/Athens - ParthenonSticker.png" alt="" class="sticker" style="--top: 4230px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Athens/Athens - PlayerSticker.png" alt="" class="sticker" style="--top: 4610px; --right: 7.5%; --rot: -5deg; --flip-x: -1;  scale: 2">
+<img src="Treasure Isles/Treasure Islands - ParrotSticker.png" alt="" class="sticker" style="--top: 4975px; --right:7.5%; --rot: 9deg; scale: 2">
+<img src="Treasure Isles/Treasure Islands - PirateSticker.png" alt="" class="sticker" style="--top: 5355px; --right: 7.5%; --rot: -5deg; --flip-x: -1; scale: 2.5">
+
+</div>
+
     <div class= "Centre-box"> 
         
 
@@ -218,11 +447,10 @@
 
         <h2>Polaris-13</h2>
         <h3>Level/Gameplay Design</h3>
-        <p>This was my final year university project that I undertook as part of a team of 6.
-             My primary job within the project was the level design of the spaceship, 
-             the points of interest and the tutorial. Additionally I worked on the crafting system, 
-             the character animation controller and the game's lighting. Polaris-13 was taken to the University of Gloucestershire's 
-            GAMEX 2026 show where it won the award for 'Best Stand'</p>
+        <p>This was my final year university project, built as part of a team of six. My main focus was the level design of the spaceship, 
+          the points of interest, and the tutorial, balancing functional detail with smooth gameplay flow. I also worked on the crafting system, 
+          the character animation controller, and the game's lighting. Polaris-13 was showcased at the University of Gloucestershire's GAMEX 2026 
+          event, where it won the Best Stand award.</p>
 
 
       <button type="button" onclick="location.href='Polaris-13.html'" class="content-ViewProject"><b>VIEW PROJECT</b></button>
@@ -255,13 +483,13 @@
 
      <div>
 
-        <h2>Unnamed Murder Mystery</h2>
+        <h2>Murder on Track</h2>
         <h3>Level Design</h3>
         <p>This project was the practical element of my Individual Research Project aiming to answer the question 'Evaluating Spatial Design and Environmental Storytelling as Narrative Tools in Video Games.'
             In order to answer this question I created a train themed murder mystery that tells its narrative to the player through environmental clues with minimal dialogue.
             The shape of the train carts and blueprint scripts were created by myself. Everything else (models, textures, etc) are free assets from Unreal's FAB store. </p>
      
-        <button type="button" onclick="location.href='Unnamed Murder Mystery.html'" class="content-ViewProject"><b>VIEW PROJECT</b></button>
+        <button type="button" onclick="location.href='Murder on Track.html'" class="content-ViewProject"><b>VIEW PROJECT</b></button>
 
      </div>
      
@@ -296,8 +524,8 @@
 
         <h2>Ernest and Agatha's</h2>
         <h3>Level Design</h3>
-        <p>This escape room was created within the level editor of the game 'Escape Simulator'. You play as the grandchild of Ernest and Agatha and have to navigate through their two favourite rooms
-            in order to reach their fortune. </p>
+        <p>Built in the Escape Simulator level editor, in this escape room you play as the grandchild of Ernest and Agatha, working through their two 
+          favourite rooms to reach their fortune. This project was built to utilise narrative framing to tell it's story.</p>
      
         <button type="button" onclick="location.href='Ernest and Agathas.html'" class="content-ViewProject"><b>VIEW PROJECT</b></button>
 
@@ -335,8 +563,9 @@
 
         <h2>Rampage Of The Hydra</h2>
         <h3>Narrative/Level Design</h3>
-        <p>Rampage of the Hydra is a short story experience created using the 'Survival RPG Engine' created by Mongo Games in Unreal Engine 5. You play as a Knight who has stumbled across
-            a village that has recently been attacked by a Hydra. Your job is to gear up and find the Hydra. What you do next is up to you... 
+        <p>Rampage of the Hydra is a short narrative experience built in Unreal Engine 5 using the Survival RPG Engine by Mongo Games. You play as a 
+          knight arriving at a village recently hit by a hydra, with the objective to gear up and track it down, leaning on scale framing and encounter tension
+          to tell it's tale.
         </p>
      
         <button type="button" onclick="location.href='Rampage Of The Hydra.html'" class="content-ViewProject"><b>VIEW PROJECT</b></button>
@@ -369,45 +598,7 @@
 
      </div>
 
-        <!-- Skippy and Snow -->
-
-     <div>
-
-        <h2>Treasure Isles - A Pirate's Journey</h2>
-        <h3>3D Modelling</h3>
-        <p>This is a game that I was contracted to work on as a 3D Artist during my second year of University. I created multiple decorative assets for the project
-            including fences, beach huts and palm trees. Treasure Isles was showcased at the University of Gloucestershire's GAMEX 2025 show where it won the award for
-            the 'Best Stand'.</p>
-     
-        <button type="button" onclick="location.href='Treasure Isles  - A Pirates Journey.html'" class="content-ViewProject"><b>VIEW PROJECT</b></button>
-
-     </div>
-     
-     <div class= "content-bigimage"> 
-
-       <img 
-       style="width: 68%; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-       src="Home Page/Skippy and Snow  - Title.png" 
-       alt="Skippy and Snow - Title" width="630" height="300"> 
-
-     </div>
-
-      <div class= "content-smallimages"> 
-        
-       <img 
-       style="width: 22%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-       src="Home Page/Skippy and Snow  - Gameplay.png" 
-       alt="Skippy and Snow  - Gameplay" width="200" height="150"> 
-       <img 
-       style="width: 23%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"
-       src="Home Page/Skippy and Snow  - Raft.png" 
-       alt="Skippy and Snow  - Raft.png" width="200" height="150">
-       <img 
-       style="width: 22%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
-       src="Home Page/Skippy and Snow  - Cannon.png" 
-       alt="Skippy and Snow  - Cannon" width="200" height="150" >
-
-     </div>
+      
 
         <!-- Frostborne -->
 
@@ -415,9 +606,10 @@
 
         <h2>Frostborne</h2>
         <h3>Level Design</h3>
-        <p>This is a level whitebox for a Viking Action-Adventure Stealth game that I worked on as a team of two for my Level Design module at University. 
-            The whitebox is for the second level of a two level story that sees the player take on the role of a viking whose village was burnt to the ground by a neighboring
-            Viking clan. Their goal is to infiltrate the neighboring Viking clan's village and choose to either wipe them out or spare them.   </p>
+        <p>This is a level whitebox for a Viking action adventure stealth game that I created in a team of two for my Level Design module at university.
+           It covers the second stage of a two part story where the player takes on the role of a Viking whose village was burnt to the ground by a rival 
+           clan. Built around stealth sightlines and careful traversal pacing, the goal is to infiltrate the neighbouring stronghold and choose whether 
+           to wipe them out or spare them.   </p>
      
         <button type="button" onclick="location.href='Frostborne.html'" class="content-ViewProject"><b>VIEW PROJECT</b></button>
 
@@ -455,9 +647,9 @@
 
         <h2>Athens</h2>
         <h3>Level Design</h3>
-        <p>Athens is a shooter map that I created for my Level Design module at University. As the name suggests it takes heavy inspiration from the city of Athens in Greece.
-            The map is created symmetrically to suit team vs team gameplay with a high risk high reward centre that takes the form of the Parthenon, the increased verticality
-            gives the centre an element of danger. Athens is playable in Unreal Engine 5's Lyra plugin. </p>
+        <p>Athens is a shooter map I built for my Level Design module at university, drawing heavy inspiration from the city in Greece. It uses a 
+          symmetrical spatial layout suited to team versus team play, highlighted by a high risk, high reward centre styled after the Parthenon 
+          where extra verticality brings more combat pressure. The map is playable in Unreal Engine 5's Lyra plugin. </p>
      
         <button type="button" onclick="location.href='Athens.html'" class="content-ViewProject"><b>VIEW PROJECT</b></button>
 
@@ -488,6 +680,80 @@
        alt="Athens - Side Top" width="200" height="150" >
 
      </div>
+
+       <!-- Skippy and Snow -->
+
+     <div>
+
+        <h2>Treasure Isles - A Pirate's Journey</h2>
+        <h3>3D Modelling</h3>
+        <p>This is a game I was contracted to work on as a 3D Artist during my second year of university, building decorative props including fences, 
+          beach huts, and palm trees. Careful asset integration and environmental storytelling helped ground the island setting, and Treasure Isles 
+          went on to win Best Stand at the University of Gloucestershire's GAMEX 2025 showcase.</p>
+     
+        <button type="button" onclick="location.href='Treasure Isles  - A Pirates Journey.html'" class="content-ViewProject"><b>VIEW PROJECT</b></button>
+
+     </div>
+     
+     <div class= "content-bigimage"> 
+
+       <img 
+       style="width: 68%; max-height: 300px; display: block; border: 5px solid #000000; box-sizing: border-box;"
+       src="Home Page/Skippy and Snow  - Title.png" 
+       alt="Skippy and Snow - Title" width="630" height="300"> 
+
+     </div>
+
+      <div class= "content-smallimages"> 
+        
+       <img 
+       style="width: 22%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"
+       src="Home Page/Skippy and Snow  - Gameplay.png" 
+       alt="Skippy and Snow  - Gameplay" width="200" height="150"> 
+       <img 
+       style="width: 23%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;"
+       src="Home Page/Skippy and Snow  - Raft.png" 
+       alt="Skippy and Snow  - Raft.png" width="200" height="150">
+       <img 
+       style="width: 22%; height: auto; min-height: 150px; max-height: 150px; display: block; border: 5px solid #000000; box-sizing: border-box;" 
+       src="Home Page/Skippy and Snow  - Cannon.png" 
+       alt="Skippy and Snow  - Cannon" width="200" height="150" >
+
+     </div>
+
+      <h4>Contact Me</h4>
+
+      <!-- Contact Me box -->
+      <div id="contact">
+      <form class="contact-form" action="https://formspree.io/f/maeoapba" method="POST">
+        <input 
+          type="text" 
+          name="name" 
+          class="form-input" 
+          placeholder="Name" 
+          required
+        >
+        
+        <input 
+          type="email" 
+          name="email" 
+          class="form-input" 
+          placeholder="Email" 
+          required
+        >
+        
+        <textarea 
+          name="message" 
+          class="form-textarea" 
+          placeholder="Type your message here..." 
+          required
+        ></textarea>
+
+        <button type="submit" class="submit-btn">Submit</button>
+      </form>
+    </div>
+    </div>
+  </section>
 
     </div>   
 
